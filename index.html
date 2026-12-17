@@ -1,0 +1,2201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>行政综合主管｜岗位职责 AI 提效最佳实践（七板块）</title>
+<style>
+:root{
+  --bg:#f5f7fa; --card:#ffffff; --ink:#1a2332; --ink2:#3d4a5c; --muted:#6b7a8f;
+  --line:#e2e8f0; --line2:#eef2f7;
+  --brand:#1e4f91; --brand-d:#163a6b; --brand-l:#eaf1fb;
+  --amber:#a15c00; --amber-l:#fdf3e3;
+  --red:#b3261e; --red-l:#fdeceb;
+  --green:#1b6b3a; --green-l:#e9f5ee;
+  --code:#0f172a; --code-bg:#f6f8fb;
+  --shadow:0 1px 3px rgba(16,32,56,.06),0 6px 20px rgba(16,32,56,.06);
+  --r:10px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  background:var(--bg); color:var(--ink); line-height:1.7; font-size:15px;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* ── 顶栏 ── */
+header.top{background:var(--brand-d);color:#fff;position:sticky;top:0;z-index:50;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+header.top .wrap{display:flex;align-items:center;gap:20px;height:54px;overflow-x:auto}
+header.top .logo{font-weight:700;font-size:15px;white-space:nowrap;letter-spacing:.3px}
+header.top nav{display:flex;gap:4px;flex:1}
+header.top nav a{color:rgba(255,255,255,.82);text-decoration:none;font-size:13.5px;padding:6px 11px;border-radius:6px;white-space:nowrap;transition:.15s}
+header.top nav a:hover{background:rgba(255,255,255,.14);color:#fff}
+
+/* ── Hero ── */
+.hero{background:linear-gradient(135deg,var(--brand-d) 0%,var(--brand) 60%,#2c6cb8 100%);color:#fff;padding:52px 0 44px}
+.hero .eyebrow{font-size:12.5px;letter-spacing:2px;opacity:.78;text-transform:uppercase;margin-bottom:12px}
+.hero h1{font-size:31px;line-height:1.32;font-weight:700;margin-bottom:16px}
+.hero .sub{font-size:15.5px;opacity:.92;max-width:820px;line-height:1.75}
+.hero .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero .meta span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);padding:5px 13px;border-radius:20px;font-size:12.5px}
+.principle{margin-top:26px;background:rgba(255,255,255,.1);border-left:3px solid #ffd27a;padding:14px 18px;border-radius:0 8px 8px 0;font-size:14.5px;line-height:1.7}
+.principle b{color:#ffd27a}
+
+/* ── 通用 ── */
+section{padding:44px 0 8px}
+h2.sec{font-size:22px;font-weight:700;display:flex;align-items:center;gap:12px;margin-bottom:8px}
+h2.sec .n{background:var(--brand);color:#fff;width:30px;height:30px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-size:15px;flex:none}
+.sec-desc{color:var(--muted);font-size:14px;margin-bottom:22px;max-width:880px}
+h3{font-size:17px;font-weight:700;margin:26px 0 10px;padding-left:11px;border-left:3px solid var(--brand)}
+h4{font-size:15px;font-weight:700;margin:18px 0 8px;color:var(--ink2)}
+p{margin-bottom:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;box-shadow:var(--shadow);margin-bottom:18px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.grid2,.grid3{grid-template-columns:1fr}}
+
+/* ── 表格 ── */
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:#fff;margin-bottom:16px}
+table{width:100%;border-collapse:collapse;font-size:13.8px}
+th{background:#f1f5fa;color:var(--ink2);font-weight:700;text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:11px 14px;border-bottom:1px solid var(--line2);vertical-align:top}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fafcfe}
+td.c,th.c{text-align:center}
+.tag{display:inline-block;padding:2px 9px;border-radius:20px;font-size:12px;font-weight:600;white-space:nowrap}
+.t-red{background:var(--red-l);color:var(--red)}
+.t-amber{background:var(--amber-l);color:var(--amber)}
+.t-green{background:var(--green-l);color:var(--green)}
+.t-blue{background:var(--brand-l);color:var(--brand)}
+.t-gray{background:#eef1f5;color:var(--muted)}
+
+/* ── 提示词块 ── */
+.prompt{background:var(--code-bg);border:1px solid var(--line);border-radius:var(--r);margin-bottom:18px;overflow:hidden}
+.prompt .ph{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;background:#eef2f8;border-bottom:1px solid var(--line)}
+.prompt .ph .t{font-size:13.5px;font-weight:700;color:var(--ink2);display:flex;align-items:center;gap:9px}
+.prompt .ph .t .v{background:var(--brand);color:#fff;padding:1px 8px;border-radius:4px;font-size:11.5px}
+.prompt .ph .t .v.v1{background:var(--muted)}
+.prompt .ph .t .v.v2{background:var(--green)}
+.btn-copy{background:var(--brand);color:#fff;border:none;padding:6px 14px;border-radius:6px;font-size:12.5px;font-weight:600;cursor:pointer;transition:.15s;white-space:nowrap;font-family:inherit}
+.btn-copy:hover{background:var(--brand-d)}
+.btn-copy.done{background:var(--green)}
+.prompt pre{font-family:"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;font-size:13px;line-height:1.72;padding:16px 18px;white-space:pre-wrap;word-break:break-word;color:var(--code);max-height:440px;overflow-y:auto}
+.prompt.v1 pre{max-height:250px;opacity:.86}
+
+/* ── 下载卡 ── */
+.dl{display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r);background:#fff;transition:.15s;text-decoration:none;color:inherit}
+.dl:hover{border-color:var(--brand);background:var(--brand-l);transform:translateY(-1px);box-shadow:var(--shadow)}
+.dl .ic{width:40px;height:40px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#fff;flex:none}
+.ic.pdf{background:#c0392b}.ic.xls{background:#1b6b3a}.ic.md{background:#475569}.ic.zip{background:#7c3aed}.ic.doc{background:#1e4f91}
+.dl .info{flex:1;min-width:0}
+.dl .info .nm{font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dl .info .ds{font-size:12.5px;color:var(--muted);margin-top:2px}
+.dl .go{font-size:12.5px;color:var(--brand);font-weight:600;white-space:nowrap}
+
+/* ── 提示条 ── */
+.note{border-radius:var(--r);padding:15px 18px;margin-bottom:16px;font-size:14px;border:1px solid}
+.note b{display:block;margin-bottom:5px}
+.note.warn{background:var(--amber-l);border-color:#f0d9ad;color:#6b4200}
+.note.bad{background:var(--red-l);border-color:#f3c9c6;color:#8a1c16}
+.note.ok{background:var(--green-l);border-color:#bfe3cd;color:#145530}
+.note.info{background:var(--brand-l);border-color:#c9dcf5;color:var(--brand-d)}
+.note ul{margin:6px 0 0 18px}
+.note li{margin-bottom:4px}
+
+/* ── 板块导航卡 ── */
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}
+@media(max-width:980px){.board{grid-template-columns:repeat(2,1fr)}}
+.bd{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:15px 16px;position:relative;transition:.15s}
+.bd.on{border-color:var(--brand);box-shadow:0 0 0 2px var(--brand-l),var(--shadow)}
+.bd .no{font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.5px}
+.bd .nm{font-size:15.5px;font-weight:700;margin:3px 0 8px}
+.bd .st{font-size:12px}
+.bd a{position:absolute;inset:0;border-radius:var(--r)}
+
+/* ── 步骤流 ── */
+.steps{display:flex;flex-direction:column;gap:10px;margin-bottom:16px}
+.step{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.step .sn{width:26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none;margin-top:1px}
+.step .sb{flex:1}
+.step .sb .st{font-weight:600;font-size:14.5px;margin-bottom:3px}
+.step .sb .sd{font-size:13.5px;color:var(--muted)}
+
+/* ── 对比块 ── */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
+@media(max-width:860px){.ba{grid-template-columns:1fr}}
+.ba>div{border-radius:var(--r);padding:16px 18px;border:1px solid}
+.ba .before{background:#fafbfc;border-color:var(--line)}
+.ba .after{background:var(--green-l);border-color:#bfe3cd}
+.ba .lb{font-size:12.5px;font-weight:700;letter-spacing:.5px;margin-bottom:8px}
+.ba .before .lb{color:var(--muted)}
+.ba .after .lb{color:var(--green)}
+.ba ul{margin-left:17px;font-size:13.8px}
+.ba li{margin-bottom:4px}
+
+/* ── KPI ── */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px;text-align:center}
+.kpi .v{font-size:24px;font-weight:800;color:var(--brand);line-height:1.2}
+.kpi .l{font-size:12.5px;color:var(--muted);margin-top:5px}
+
+/* ── 板块头部 ── */
+.bhead{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:var(--r);padding:20px 24px;margin-bottom:18px;box-shadow:var(--shadow)}
+.bhead .k{font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:1px}
+.bhead .t{font-size:21px;font-weight:700;margin:4px 0 8px}
+.bhead .d{font-size:14px;color:var(--ink2)}
+.bhead .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+
+/* ── 待补板块 ── */
+.todo{background:#fff;border:1px dashed #c8d3e0;border-radius:var(--r);padding:18px 20px;margin-bottom:14px}
+.todo .th{display:flex;align-items:center;gap:10px;margin-bottom:8px;flex-wrap:wrap}
+.todo .th .nm{font-size:16px;font-weight:700}
+.todo .th .no{background:#eef1f5;color:var(--muted);font-size:12px;font-weight:700;padding:2px 8px;border-radius:5px}
+
+footer{background:var(--ink);color:rgba(255,255,255,.7);padding:34px 0;margin-top:52px;font-size:13px}
+footer b{color:#fff}
+.toc-inline{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.toc-inline a{background:#fff;border:1px solid var(--line);padding:6px 13px;border-radius:20px;font-size:13px;color:var(--brand);text-decoration:none;transition:.15s}
+.toc-inline a:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.hl{background:#fff3bf;padding:0 3px;border-radius:2px}
+.toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--ink);color:#fff;padding:11px 22px;border-radius:24px;font-size:13.5px;box-shadow:0 8px 24px rgba(0,0,0,.22);opacity:0;transition:.28s;z-index:99}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="logo">行政综合主管 · AI 提效最佳实践</div>
+    <nav>
+      <a href="#boards">七板块</a>
+      <a href="#method">提效方法</a>
+      <a href="#c1">① 公务车</a>
+      <a href="#c2">② 资金</a>
+      <a href="#b1">③ 招投标</a>
+      <a href="#c4">④ 低耗品</a>
+      <a href="#a1">⑤ 合同</a>
+      <a href="#c6">⑥ 微改造</a>
+      <a href="#c7">⑦ 后勤安全</a>
+      <a href="#verify">如何核对</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Best Practice · 七板块完整版</div>
+    <h1>综合办公室行政综合主管<br>岗位职责 AI 提效最佳实践</h1>
+    <div class="sub">
+      按岗位职责的七个板块组织。每个板块给出：<b>岗位职责</b>、<b>AI 提效方式方法</b>、<b>可直接复制的提示词</b>（终版 + 傻瓜版）、<b>可下载的虚拟数据</b>、<b>如何核对提效</b>。
+      七个板块<b>全部实跑验证过</b>——每份提示词都用虚拟数据真跑一遍，AI 出过的错已写进核验清单。
+    </div>
+    <div class="meta">
+      <span>对象：集团下属二级企业（物业运营·约100人）</span>
+      <span>岗位：综合办公室 行政综合主管</span>
+      <span>依据：2026-12-16 会议收口共识</span>
+      <span>版本：七板块完整版（全部已实跑）</span>
+    </div>
+    <div class="principle">
+      <b>核心原则</b>：AI 归集影响决策的关键信息，人做选择。所有 AI 产出绑定源文件、经岗位人员审核后再交付。
+      本材料中所有效果数字均为<b>虚拟示例</b>，真实效果以您自己填的 A/B 对比表为准。
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+
+<!-- ═══════════ 七板块 ═══════════ -->
+<section id="boards">
+  <h2 class="sec"><span class="n">2</span>岗位职责七板块全景</h2>
+  <p class="sec-desc">行政综合主管的活按这七块切。<b>七个板块全部实跑验证过</b>——每块都给了岗位职责、AI 提效方法、终版与傻瓜版提示词、可下载的虚拟数据、核验清单。边界那栏最重要：AI 不碰的那部分，才是您放心的理由。</p>
+
+  <div class="board">
+    <div class="bd on"><div class="no">板块 ①</div><div class="nm">公务车</div><div class="st"><span class="tag t-green">C1 已实跑</span></div><a href="#c1"></a></div>
+    <div class="bd on"><div class="no">板块 ②</div><div class="nm">资金计划</div><div class="st"><span class="tag t-green">C2 已实跑</span></div><a href="#c2"></a></div>
+    <div class="bd on"><div class="no">板块 ③</div><div class="nm">招投标采购</div><div class="st"><span class="tag t-green">B1 已实跑</span></div><a href="#b1"></a></div>
+    <div class="bd on"><div class="no">板块 ④</div><div class="nm">文具及低耗品</div><div class="st"><span class="tag t-green">C4 已实跑</span></div><a href="#c4"></a></div>
+    <div class="bd on"><div class="no">板块 ⑤</div><div class="nm">合同管理</div><div class="st"><span class="tag t-green">A1 已实跑</span></div><a href="#a1"></a></div>
+    <div class="bd on"><div class="no">板块 ⑥</div><div class="nm">办公场地微改造</div><div class="st"><span class="tag t-green">C6 已实跑</span></div><a href="#c6"></a></div>
+    <div class="bd on"><div class="no">板块 ⑦</div><div class="nm">后勤保障 + 安全专项</div><div class="st"><span class="tag t-green">C7 已实跑</span></div><a href="#c7"></a></div>
+    <div class="bd" style="background:var(--brand-l);border-color:#c9dcf5"><div class="no">通用</div><div class="nm">提效方法论</div><div class="st"><span class="tag t-blue">本版已含</span></div><a href="#method"></a></div>
+  </div>
+
+  <div class="tw">
+    <table>
+      <thead>
+        <tr>
+          <th style="width:150px">板块</th>
+          <th>岗位职责（现状在做什么）</th>
+          <th>AI 提效方式方法（AI 接走哪部分）</th>
+          <th style="width:170px">主要交付物</th>
+          <th style="width:210px">边界：AI 不碰什么</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:var(--green-l)">
+          <td><b>① 公务车</b><br><span class="tag t-green">C1 已实跑</span></td>
+          <td>派车单在 OA、加油明细在油卡账单、ETC 在平台、里程记在司机手写本、临时用车在微信群；同一趟出车在派车单和报销单各算一次；年检保险保养到期靠人工记忆</td>
+          <td>以车牌号+时间段为主键，把四五个来源归到一处；按车牌+时段做去重与漏项比对；百公里油耗异常、ETC 通行时间落在批准时段之外按规则跑口径校验；到期设成定时提醒</td>
+          <td>车辆台账、单车费用归集表、重复/漏项清单、异常明细、到期预警表</td>
+          <td>费用分摊到成本中心的归属判断、节假日出车是否合规</td>
+        </tr>
+        <tr style="background:var(--green-l)">
+          <td><b>② 资金计划</b><br><span class="tag t-green">C2 已实跑</span></td>
+          <td>次月资金计划表靠各部门报、汇总靠人工；预算执行进度要问才知，超支事后才发现；含税/不含税混用、科目归类不一致</td>
+          <td>读取各部门上报表按既定口径汇总；预算科目与实际支出对齐自动标偏差；按企业既定科目表做归一，冲突项标出</td>
+          <td>资金计划汇总表、执行进度看板、三色预警、口径冲突清单</td>
+          <td>预算调整、科目口径的最终认定</td>
+        </tr>
+        <tr style="background:var(--green-l)">
+          <td><b>③ 招投标采购</b><br><span class="tag t-green">B1 已实跑</span></td>
+          <td>招标公告分散靠人工盯；招标文件逐页研读找评分项、找资格要求；资质材料散在各处用时到处找；标书编制周期长、漏项返工；比价靠人工整理多轮报价</td>
+          <td>提取条款与评分项拆成结构化响应清单；按招标要求自动匹配资质库；生成方案章节初稿；多轮报价归集与成本拆解</td>
+          <td>评分项拆解表、废标风险清单、响应清单、资质匹配结果、比价表</td>
+          <td>报价策略、资质是否满足、最终是否投标</td>
+        </tr>
+        <tr style="background:var(--green-l)">
+          <td><b>④ 文具及低耗品</b><br><span class="tag t-green">C4 已实跑</span></td>
+          <td>领用靠手写登记、库存数量无法实时查看；低值易耗品浪费、重复申领；采购与库存不联动，买了才发现还有；报废处理无标准流程</td>
+          <td>领用记录结构化、库存自动扣减；按部门与品类做消耗趋势分析、异常标出；采购前先看库存水位；按规则生成报废清单</td>
+          <td>库存台账、领用明细、消耗分析、异常清单、采购建议</td>
+          <td>报废审批、采购决策</td>
+        </tr>
+        <tr style="background:var(--green-l)">
+          <td><b>⑤ 合同管理</b><br><span class="tag t-green">A1 已实跑</span></td>
+          <td>合同在各部门文件夹、到期靠人工记忆；倒签风险——流程走完日期对不上；合同审查排期长、标准不统一；履约评估靠人肉标注、Excel 反复透视</td>
+          <td>批量导入建台账、到期前自动预警；流程进度可视化与日期逻辑校验；第一遍审查交 AI 识别无效条款、权责失衡、履约漏洞；条款梳理+数据整理+交叉核对</td>
+          <td>合同台账、到期预警、特殊条款表、待确认清单、风险等级判定、履约报告</td>
+          <td>合同条款的商务判断、是否续签、报价涨不涨</td>
+        </tr>
+        <tr style="background:var(--green-l)">
+          <td><b>⑥ 办公场地微改造</b><br><span class="tag t-green">C6 已实跑</span></td>
+          <td>改造需求散在口头与群消息；预算、图纸、验收资料分散；验收标准不明确、返工</td>
+          <td>需求结构化形成可跟踪工单；按项目归集材料；按既定标准生成验收清单</td>
+          <td>需求清单、进度表、项目档案、验收清单</td>
+          <td>方案设计、造价审核、验收结论</td>
+        </tr>
+        <tr style="background:var(--green-l)">
+          <td><b>⑦ 后勤保障 + 安全专项</b><br><span class="tag t-green">C7 已实跑</span></td>
+          <td>会议纪要靠人工整理、决议与任务对不上；任务派发靠口头传达、到期没人提醒；外包服务台账与巡检记录靠手工汇总；安全检查整改闭环靠人盯；制度查询靠翻文件</td>
+          <td>录音转写、决议自动关联任务；任务关联责任人到期提醒；读取现场记录与纸质单据批量生成台账；检查项清单化、整改跟踪到销项；制度入库自然语言问答且每句可溯源</td>
+          <td>纪要+任务清单、待办看板、月度服务台账、整改台账、制度问答入口</td>
+          <td>安全检查结论、整改是否销项</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>2.1 七板块实跑后的错误规律</h3>
+  <p class="sec-desc">七个板块全部实跑，AI 出错的规律高度一致。<b>这五类错误不是某个任务的偶然，是跨任务的共性</b>——所以 3.4 节的六项核心项和 3.5 节的三条铁律，都是从这张表里长出来的。</p>
+  <div class="tw">
+    <table>
+      <thead><tr><th style="width:140px">错误类型</th><th>出现在哪</th><th style="width:280px">后果</th><th style="width:170px">堵住它的核心项</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><b>主键未归一</b></td>
+          <td>C1 车牌 6 种写法、C2 科目写法不一、C4 物品名 16 种、C6 需求重复登记</td>
+          <td>3 辆车变 6 辆、8 个物品变 16 个、需求虚增一条。<b>地基错了，后面所有汇总都不可信</b></td>
+          <td>① 字段与口径</td>
+        </tr>
+        <tr>
+          <td><b>单位/口径选错</b></td>
+          <td>C1 升数vs金额、C2 万元当元、C4 箱当包、C6 优先级口径</td>
+          <td>少算 28.7 万、少算 14 包（占 20%）、油耗误判成「车有毛病」</td>
+          <td>① 字段与口径<br>⑥ 基准与输出格式</td>
+        </tr>
+        <tr>
+          <td><b>汇总行陷阱</b></td>
+          <td>C2 部门表自带的「合计」行</td>
+          <td>整部门金额翻倍。真实业务里这行几乎必然存在</td>
+          <td>① 字段与口径</td>
+        </tr>
+        <tr>
+          <td><b>跨来源校验全漏</b></td>
+          <td><b>全部七个板块</b>：补充协议、符合性检查项、油卡vs报销、预算vs明细、账面vs推算、需求vs群聊、闭环五项</td>
+          <td>AI 只做字面提取，不做来源间比对——<b>而这恰恰是最值钱的部分</b></td>
+          <td>② 交叉校验<br>⑤ 风险单列成表</td>
+        </tr>
+        <tr>
+          <td><b>过于自信</b></td>
+          <td>A1 待确认清单为空、B1「不收取」填成「未提及」、C7「已整改」当闭环</td>
+          <td>看起来全对了，没人去补；整改完成率虚高一倍</td>
+          <td>③ 不确定就说不确定</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note bad">
+    <b>三个最危险的错误</b>
+    <table style="margin-top:8px">
+      <tr><th style="width:110px">板块</th><th style="width:230px">错误</th><th>为什么最危险</th></tr>
+      <tr><td>C7 后勤安全</td><td>制度引用未校验版本</td><td>同名制度有现行 V2.0 和已废止 V1.0，引用错了会让人<b>照着废止的规矩办事</b></td></tr>
+      <tr><td>C7 后勤安全</td><td>「已整改」当闭环</td><td>按状态字段统计完成率 40%，逐条核对真实只有 20%——<b>安全隐患还在那儿</b></td></tr>
+      <tr><td>C2 资金计划</td><td>万元当元</td><td>少算 28.7 万，资金计划失真，且<b>数字看起来完全合理</b></td></tr>
+    </table>
+    共同点：<b>错误结果看起来都是合理的</b>，不核对就发现不了。
+  </div>
+
+  <h3>2.2 跑完七板块暴露的规则资产缺口</h3>
+  <p class="sec-desc">这五处缺口<b>AI 都修不了，但都能指出来</b>。它们比单个项目的数字错误更值钱——补上之后所有同类任务都受益。这是跑任务除省时间之外的第二重价值。</p>
+  <div class="tw">
+    <table>
+      <thead><tr><th style="width:120px">板块</th><th style="width:240px">缺口</th><th>依据</th><th style="width:150px">影响面</th></tr></thead>
+      <tbody>
+        <tr><td>C1 公务车</td><td>费用分摊口径未定义</td><td>车辆归属部门 ≠ 用车部门，制度未规定按里程还是按次数分摊</td><td>所有车辆费用归集</td></tr>
+        <tr><td>C2 资金计划</td><td>科目映射表未覆盖全部写法</td><td>映射表 15 条，后续上报出现新写法需先补表</td><td>每次汇总都可能遇到</td></tr>
+        <tr><td>C4 低耗品</td><td><b>报废审批流程缺失</b></td><td>制度 ZD-005 第十一条原文标注「待补充」</td><td>全部低耗品报废</td></tr>
+        <tr><td>C6 微改造</td><td><b>验收标准库缺 3 类项目</b></td><td>照明、净水、市政划线完全无标准；制度 ZD-008 第十二条原文「本条缺失」</td><td>同类项目完工后无验收依据</td></tr>
+        <tr><td>C7 后勤安全</td><td>制度清单含已废止版本</td><td>ZD-002（V1.0 已废止）与 ZD-001（V2.0 现行）同名，未从检索范围排除</td><td>所有制度问答</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note ok">
+    <b>这就是三层递进里第三层「规则资产」的落地</b>
+    口径清单 + 资质库 + 制度库——把这些缺口补上，<b>人走了也能跑，新人上手即用，AI 换模型也不掉质量</b>。
+    跑任务不只是为了省时间，也是为了让缺口显形。
+  </div>
+
+  <div class="note info">
+    <b>扩场景的推荐顺序（按「规则清晰度」排，不是按「哪个最痛」排）</b>
+    合同 → 招投标 → 后勤纪要 → 公务车 → 资金计划 → 低耗品 → 微改造。
+    理由：提效 ≈ 规则清晰度 × 数据质量 ×（1 − 人工核对成本）。规则越清、结果越可核、后面越能接着受益的先做。
+    跑通一个任务立刻问一句「这件事下一步是谁在做」，把链路接上——提效就从「省 2 小时」变成「整条线省 2 天」。
+    <b>本材料七个板块已按此顺序全部跑完</b>，每块都给了终版与傻瓜版提示词。
+  </div>
+</section>
+
+<!-- ═══════════ 提效方法 ═══════════ -->
+<section id="method">
+  <h2 class="sec"><span class="n">3</span>AI 提效方式方法（通用，所有板块适用）</h2>
+  <p class="sec-desc">这部分是方法论，不绑具体任务。<b>七个板块的提示词都是照这套方法写的</b>——您改自己的任务，也照这套套。</p>
+
+  <h3>3.1 提效公式：为什么有的场景提效明显、有的不明显</h3>
+  <div class="card">
+    <div style="text-align:center;padding:12px 0 18px;font-size:19px;font-weight:700;color:var(--brand)">
+      提效 ≈ 规则清晰度 × 数据质量 ×（1 − 人工核对成本）
+    </div>
+    <div class="grid3">
+      <div style="border:1px solid var(--line);border-radius:8px;padding:14px">
+        <h4 style="margin-top:0">规则清晰度</h4>
+        <p style="font-size:13.5px;color:var(--ink2);margin:0">「什么算异常用车」「到期提前多久预警」「哪些标值得投」——这些判断不在手册里。规则越清楚，AI 执行越稳。规则模糊的场景，AI 只能给参考，不能替你省核对。</p>
+      </div>
+      <div style="border:1px solid var(--line);border-radius:8px;padding:14px">
+        <h4 style="margin-top:0">数据质量</h4>
+        <p style="font-size:13.5px;color:var(--ink2);margin:0">扫描件、命名混乱的文件夹、口径不统一的金额，都会把提效吃掉。第一轮先脱敏跑通流程，再用真数据——这不是谨慎，是省时间。</p>
+      </div>
+      <div style="border:1px solid var(--line);border-radius:8px;padding:14px">
+        <h4 style="margin-top:0">人工核对成本</h4>
+        <p style="font-size:13.5px;color:var(--ink2);margin:0">如果 AI 产出您要逐字核一遍才敢用，那不叫提效。所以提示词必须要求<b>标出处</b>和<b>标待确认</b>——核对成本降下来，提效才成立。</p>
+      </div>
+    </div>
+  </div>
+
+  <h3>3.2 五条通用跑法（照着做，少走弯路）</h3>
+  <div class="steps">
+    <div class="step"><div class="sn">1</div><div class="sb"><div class="st">一次只做一件事</div><div class="sd">别把五个任务塞进一条提示词。分开跑更准，出错也好定位。</div></div></div>
+    <div class="step"><div class="sn">2</div><div class="sb"><div class="st">明确「不要猜」</div><div class="sd">提取不到的字段让它留空并标注「待确认」，比编一个看起来合理的值安全得多。<b>这条是所有提示词的底线</b>。</div></div></div>
+    <div class="step"><div class="sn">3</div><div class="sb"><div class="st">要求标出处</div><div class="sd">每条结论注明来源页码或条款号。审核时能快速定位，核对成本才降得下来。</div></div></div>
+    <div class="step"><div class="sn">4</div><div class="sb"><div class="st">先看骨架再填肉</div><div class="sd">长文档先让它列提纲，确认结构对了再展开。结构错了，填得再细也是白填。</div></div></div>
+    <div class="step"><div class="sn">5</div><div class="sb"><div class="st">敏感数据先脱敏</div><div class="sd">合同金额、对方名称先替换成「合同 A」「某供应商」，跑通流程后再用真数据。国资内控背景下这条不是可选项。</div></div></div>
+  </div>
+
+  <h3>3.3 三层递进：提效从「省 2 小时」到「整条线省 2 天」</h3>
+  <div class="grid3">
+    <div class="card" style="margin:0">
+      <div class="tag t-blue" style="margin-bottom:8px">第一层 · 单点</div>
+      <h4 style="margin-top:0">一个任务跑通</h4>
+      <p style="font-size:13.5px;color:var(--ink2);margin:0">例：A1 合同台账。原来半天到一天，现在压缩到读文件+核对。产出是一张能用的台账。</p>
+    </div>
+    <div class="card" style="margin:0">
+      <div class="tag t-blue" style="margin-bottom:8px">第二层 · 链路</div>
+      <h4 style="margin-top:0">把上下游接上</h4>
+      <p style="font-size:13.5px;color:var(--ink2);margin:0">台账 → 到期预警 → 续签清单 → 履约评估。跑通一个立刻问「这件事下一步是谁在做」。</p>
+    </div>
+    <div class="card" style="margin:0">
+      <div class="tag t-blue" style="margin-bottom:8px">第三层 · 规则资产</div>
+      <h4 style="margin-top:0">把经验变成资产</h4>
+      <p style="font-size:13.5px;color:var(--ink2);margin:0">口径清单 + 资质库 + 制度库。规则沉淀下来，人走了也能跑；这也是后面谈企业版的底稿。</p>
+    </div>
+  </div>
+
+  <h3>3.4 岗位提示词的核心项</h3>
+  <p class="sec-desc">这条是全篇最实用的部分。一个岗位提示词写得好不好，不看措辞漂不漂亮，看下面六项有没有写进去。<b>七个板块的提示词都是照这六项写的</b>——您拿到后改自己的任务，也照这六项套。</p>
+  <div class="tw">
+    <table>
+      <thead><tr><th style="width:150px">核心项</th><th style="width:300px">写进提示词的话</th><th>不写会怎样</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><b>① 字段与口径</b></td>
+          <td>把字段列全，并且<b>把容易混的拆成两列</b>：金额拆「合同金额」+「金额口径」，日期拆「甲方签订」+「乙方签订」</td>
+          <td>口径混在一列，错误就藏得住——两个合同一个含税一个不明，汇总相加没有意义</td>
+        </tr>
+        <tr>
+          <td><b>② 交叉校验</b></td>
+          <td>要求它比对<b>正文 vs 附件、主合同 vs 补充协议、甲方日期 vs 乙方日期</b>，不一致的单独列差异</td>
+          <td>这是最容易漏、也最致命的一项。台账看起来完整，实际金额少记 4.2 万——审计一问就是硬伤</td>
+        </tr>
+        <tr>
+          <td><b>③ 不确定就说不确定</b></td>
+          <td>提取不到的一律填「待确认」，<b>禁用「未注明」「未提及」这类自造措辞</b>；口径不明的金额列不填数字</td>
+          <td>「未注明」看起来像「全对了」，没人会去补；「待确认」是可派活的待办。这是<b>最隐蔽也最危险</b>的一类错误</td>
+        </tr>
+        <tr>
+          <td><b>④ 每条标出处</b></td>
+          <td>每条记录注明来自哪份文件的第几条、哪个章节、招标文件第几页</td>
+          <td>审核时无法快速定位，您只能逐字重读一遍原文——核对成本吃掉全部提效</td>
+        </tr>
+        <tr>
+          <td><b>⑤ 风险单列成表</b></td>
+          <td>把废标风险、惩罚性条款、特殊条款、待确认项从字段里<b>拎出来独立成表</b></td>
+          <td>藏在字段里的风险会被忽略。符合性检查项漏一条就是废标，不是「下次注意」能解决的</td>
+        </tr>
+        <tr>
+          <td><b>⑥ 基准与输出格式</b></td>
+          <td>明确基准日用今天的日期（不要让它拿文件日期当基准）；指定输出 Excel + 几份清单</td>
+          <td>基准日错了，到期预警整个失效；输出格式不定，每次都要手工重排</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note ok">
+    <b>一句话记住</b>
+    提示词的价值不在「让 AI 更聪明」，而在<b>让 AI 不确定的时候把不确定说出来</b>。
+    六项里有四项（②③⑤①的拆列）本质都在做同一件事：把「看起来完整但实际失真」变成「缺口可见、可核、可派活」。
+  </div>
+
+  <h3>3.5 傻瓜版提示词：三条铁律版</h3>
+  <p class="sec-desc">六项核心项是完整版。但日常大量任务不需要完整版——<b>把六项压成三条铁律，就够一线人员直接用</b>。三条铁律是六项的最小可用子集：标出处（④）、不确定就说不确定（③）、风险单列成表（⑤）。字段和交叉校验按需加。</p>
+  <div class="prompt">
+    <div class="ph">
+      <div class="t"><span class="v v2">傻瓜版</span>通用填空模板 · 三条铁律，改任务只改中括号</div>
+      <button class="btn-copy" data-target="p-lite">复制模板</button>
+    </div>
+    <pre id="p-lite">【做什么】把这个文件夹里的 [什么文件]，整理成一份 [什么表]。
+
+【要哪些列】
+[列1]、[列2]、[列3]、[列4]、[列5]、[列6]。
+（容易混的拆成两列：金额拆「金额」+「口径」，日期拆「甲方」+「乙方」）
+
+【三条铁律，必须照做】
+1. 每条记录注明来自哪份文件第几条或第几页，我要能翻回去核对。
+2. 提取不到的一律填「待确认」，不要猜，不要写「未注明」，也不要留空。
+3. 发现不一致、异常、风险的，单独列一张表写清楚，不要塞进上面的列里。
+
+【输出】Excel 表格 + 那张单独的异常表。</pre>
+  </div>
+  <div class="grid3">
+    <div class="card" style="margin:0">
+      <div class="tag t-green" style="margin-bottom:8px">铁律 1</div>
+      <h4 style="margin-top:0">每条标出处</h4>
+      <p style="font-size:13.5px;color:var(--ink2);margin:0">对应核心项 ④。这条决定您核对要花多久——不标出处，产出等于要重读一遍原文，提效归零。</p>
+    </div>
+    <div class="card" style="margin:0">
+      <div class="tag t-amber" style="margin-bottom:8px">铁律 2</div>
+      <h4 style="margin-top:0">不确定就说不确定</h4>
+      <p style="font-size:13.5px;color:var(--ink2);margin:0">对应核心项 ③。<b>这条最不能省</b>——「未注明」看起来像「全对了」，没人会去补；「待确认」是可派活的待办。</p>
+    </div>
+    <div class="card" style="margin:0">
+      <div class="tag t-red" style="margin-bottom:8px">铁律 3</div>
+      <h4 style="margin-top:0">风险单列成表</h4>
+      <p style="font-size:13.5px;color:var(--ink2);margin:0">对应核心项 ⑤。藏在字段里的风险会被忽略。废标条款、金额冲突、日期异常，拎出来才看得见。</p>
+    </div>
+  </div>
+  <div class="note warn">
+    <b>傻瓜版什么时候不够用</b>
+    三种情况必须回到完整版：<b>①有交叉校验要求</b>（主合同 vs 补充协议、正文 vs 附件、甲方日期 vs 乙方日期）；<b>②有硬性口径规则</b>（灯号分档、基准日、废标判定）；<b>③产出要直接给领导看或进审计</b>。
+    傻瓜版省的是打字时间，不是核对要求——三条铁律一条都不能删。
+  </div>
+
+  <h3>3.6 提示词进化路径：从「随手问」到「规则资产」</h3>
+  <p class="sec-desc">提示词不是一次写好的，是一层层长出来的。<b>每一层解决上一层的问题，同时带来新的代价</b>——所以不是越高越好，是匹配当前阶段。</p>
+  <div class="tw">
+    <table>
+      <thead><tr><th style="width:110px">层级</th><th style="width:150px">长什么样</th><th>解决了什么</th><th style="width:200px">代价 / 什么时候别用</th><th style="width:150px">升级信号</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><b>L0 随手问</b><br><span class="tag t-gray">别用</span></td>
+          <td>「帮我看下这份合同」</td>
+          <td>什么都没有。AI 会给一段看起来通顺的总结</td>
+          <td>结果不可核、口径不可控、同一个问题两次答案不同。<b>任何要交付的活都别停在这层</b></td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td><b>L1 傻瓜版</b><br><span class="tag t-blue">日常主力</span></td>
+          <td>填空模板 + 三条铁律（见 3.5）</td>
+          <td>结果可核、缺口可见。改任务只改中括号，一线人员直接能用</td>
+          <td>不处理交叉校验和硬性口径；换个人跑，口径可能不一样</td>
+          <td>同一任务一周跑三次以上，或者开始有人问「上次那个口径是什么」</td>
+        </tr>
+        <tr>
+          <td><b>L2 岗位版</b><br><span class="tag t-green">本材料七板块</span></td>
+          <td>六项核心项全覆盖，含交叉校验、口径规则、基准日、输出格式</td>
+          <td>能直接交付、敢给领导看、审计问得住。错误率显著下降</td>
+          <td>提示词长，改一次要重新想一遍；新人不看说明容易漏掉硬性要求</td>
+          <td>跑熟了、口径稳定了、想让它一键调用而不是每次粘贴</td>
+        </tr>
+        <tr>
+          <td><b>L3 skill 封装</b><br><span class="tag t-amber">自动化</span></td>
+          <td>提示词 + 字段口径 + 输出模板 + 核验清单，打包成一个可调用的能力</td>
+          <td>不用每次粘贴；输出格式稳定；口径跟着版本走，不会因为换人而漂</td>
+          <td>要维护。输入变了、口径改了都得同步更新，<b>过期 skill 比没 skill 更危险</b>——它会稳定地给出过时结果</td>
+          <td>发现自己在反复补同一类例外规则，说明该往下一层了</td>
+        </tr>
+        <tr>
+          <td><b>L4 专家级规则资产</b><br><span class="tag t-red">护城河</span></td>
+          <td>口径规则清单 + 错题库（AI 出过的错）+ 例外处理规则</td>
+          <td>人走了也能跑，新人上手即用；AI 换代模型也不掉质量（错题库即回归用例）</td>
+          <td>最贵。要持续往里写，且必须有人负责维护口径</td>
+          <td>—</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note info">
+    <b>为什么 L3 之后还要 L4</b>
+    提示词管的是「这一次怎么做对」，<b>错题库管的是「下一次不要再错同一个地方」</b>。
+    3.4 那张表里「AI 曾经怎么错」的一列，本质就是错题库的雏形——把它沉淀成文件，AI 换模型、换人操作时才有对照基准。
+    这也是三层递进里第三层「规则资产」的落地形式：<b>口径清单 + 资质库 + 制度库</b>，人走了也能跑。
+  </div>
+  <div class="note warn">
+    <b>一条反直觉的提醒</b>
+    不是所有任务都该升到 L4。<b>低频、口径还在变的任务，停在 L1 傻瓜版最划算</b>——为它建规则资产，维护成本会超过它省下的时间。
+    判断标准很简单：<b>这个任务会不会被第二个人接手？会不会被审计问到？</b>会，才值得往上走。
+  </div>
+</section>
+
+<!-- ═══════════ ① 公务车 C1 ═══════════ -->
+<section id="c1">
+  <div class="bhead">
+    <div class="k">板块 ① 公务车 · 任务 C1</div>
+    <div class="t">车辆费用归集与异常核查</div>
+    <div class="d">为什么跑这个：六个来源各记一套，同一趟出车在派车单和报销单各算一次；费用归集、异常识别、到期预警三件事一次做完，且结果可直接给领导看。</div>
+    <div class="tags">
+      <span class="tag t-green">已实跑验证</span>
+      <span class="tag t-blue">原耗时：1–2 天/月</span>
+      <span class="tag t-amber">8 类错误已核验并修正</span>
+      <span class="tag t-gray">虚拟数据：6 份自造脱敏素材</span>
+    </div>
+  </div>
+
+  <h3>C1-1 岗位职责：这块活现在在做什么</h3>
+  <div class="ba">
+    <div class="before">
+      <div class="lb">现状痛点</div>
+      <ul>
+        <li>派车单在 OA、加油在油卡账单、ETC 在平台、里程记在司机手写本</li>
+        <li>同一趟出车在派车单和报销单各算一次，费用重复</li>
+        <li>车牌在各来源写法不一，汇总时对不上</li>
+        <li>年检、保险、保养到期靠人工记忆</li>
+        <li>油耗异常要翻全部记录才看得出</li>
+      </ul>
+    </div>
+    <div class="after">
+      <div class="lb">AI 接走哪部分</div>
+      <ul>
+        <li>车牌归一后把六个来源归到一处</li>
+        <li>油卡与报销按「车牌+日期+金额」匹配去重</li>
+        <li>按「车牌+时段」匹配派车单，落空的单列无单费用</li>
+        <li>派车单里程与手写本逐笔比对</li>
+        <li>百公里油耗按升数算，先剔除无单费用</li>
+        <li>保险、年检、保养到期按基准日分档预警</li>
+      </ul>
+    </div>
+  </div>
+  <div class="note info">
+    <b>边界：AI 不碰什么</b>
+    费用分摊到哪个成本中心、节假日出车是否合规——必须人拍板。车辆归属部门 ≠ 用车部门（京A12345 归综合办，市场部也在用），分摊口径制度里没定义，AI 只能给归集依据。
+  </div>
+
+  <h3>C1-2 提示词（可直接复制）</h3>
+  <p class="sec-desc">终版提示词，已实跑验证。六个文件一起发给 AI 即可，<b>无需再调</b>。最关键的两条约束是「车牌归一」和「先剔除无单费用再算油耗」——后者不做，AI 会把无单加油算进油耗，误判成车有问题。</p>
+  <div class="prompt">
+    <div class="ph">
+      <div class="t"><span class="v v2">终版</span>车辆费用归集与异常核查 · 已实跑验证</div>
+      <button class="btn-copy" data-target="p-c1">复制提示词</button>
+    </div>
+    <pre id="p-c1">我给你六个文件：派车单明细、油卡消费明细、ETC通行明细、车辆费用报销、车辆档案、司机手写里程本。请按顺序做六件事。
+
+【第一步：车牌归一】
+六个文件的车牌写法不一致（京A12345 / 京A·23456 / 京A 34567 / 手写本简写 A12345）。
+统一规则：去掉空格、间隔号、连字符后大写；手写本缺「京」字前缀的补上。
+输出一张「归一前写法 → 归一后」对照表，注明每种写法出现在哪个文件、几笔。
+这一步做完再往下做，不要跳过。
+
+【第二步：费用逐笔归因】
+把油卡、ETC、停车费每一笔，按「归一后车牌 + 日期 + 时间」去匹配派车单的用车时段：
+- 匹配上的，注明对应的派车单号与用车事由
+- 匹配不上的，单独列「无单费用清单」
+- 同一文件内所有字段完全相同的行视为重复行，去重并单列「重复行清单」，注明原表行号
+
+【第三步：疑似重复报销】
+报销单与油卡账单按「车牌 + 日期 + 金额」匹配，命中即标「疑似重复」。
+只标注，不自动剔除——也可能油卡已退款而现金是另一笔。
+单列「疑似重复清单」，注明报销单号、对应油卡日期、关联派车单、判定依据。
+
+【第四步：里程交叉核对】
+派车单里程（结束−起始）与手写里程本逐笔比对，输出差异清单。
+手写本有记录而派车单无对应单据的，标「有行驶无单据」。
+手写本有涂改痕迹的，保留原样并注明。
+
+【第五步：费用台账与油耗】
+按车牌汇总：行驶里程、油卡升数、油卡金额、ETC 金额、停车费、费用合计。
+费用合计不含报销单金额（报销与油卡重复，已单列）。
+百公里油耗必须用「加油升数 ÷ 行驶里程 × 100」，不要用金额。
+关键：先剔除第二步标出的「无单费用」再算油耗，同时输出「含无单」与「剔除无单」两个数字，让我看到差异来源。
+
+【第六步：到期预警】
+基准日用今天的日期。按车辆档案输出：
+- 年检到期、保险到期：已过期 / 30 天内红灯 / 31–90 天黄灯 / 90 天以上正常
+- 保养：按「下次保养里程 − 当前里程」的差值提醒
+
+【硬性要求】
+- 每条记录注明来自哪个文件、哪一行
+- 提取不到的一律填「待确认」，不要写「未注明」也不要留空
+- 金额口径不明的，金额列填「口径待确认」不要填数字
+- 费用分摊到成本中心的结论不要给，只输出「用车部门 × 车牌 × 金额」的归集依据表，分摊口径与结论列填「待确认」
+- 输出 Excel：车牌归一对照、车辆费用台账、费用逐笔归因、疑似重复清单、无单费用清单、里程核对、到期预警、费用归集依据、待确认清单</pre>
+  </div>
+
+  <h4>傻瓜版（临时查一辆车、快速估个费用时用）</h4>
+  <p class="sec-desc">三条铁律版，不做里程交叉核对和油耗剔除。<b>做月度台账、要给领导看，用上面的终版。</b></p>
+  <div class="prompt">
+    <div class="ph">
+      <div class="t"><span class="v">傻瓜版</span>车辆费用速查 · 三条铁律，不做交叉校验</div>
+      <button class="btn-copy" data-target="p-c1-lite">复制提示词</button>
+    </div>
+    <pre id="p-c1-lite">把这几个文件里的车辆费用，按车牌汇总成一张表。
+
+要这些列：车牌、行驶里程、油费金额、ETC 金额、费用合计、对应派车单号。
+
+三条铁律，必须照做：
+1. 每条注明来自哪个文件哪一行，我要能翻回去核对。
+2. 提取不到的一律填「待确认」，不要猜，不要写「未注明」，也不要留空。
+3. 有对不上派车单的、金额重复的、里程对不上的，单独列一张表写清楚。
+
+注意：车牌写法不统一（京A12345 / 京A·23456 / A12345），先归一再汇总。
+
+输出：Excel 汇总表 + 那张单独的异常表。</pre>
+  </div>
+
+  <h3>C1-3 核验提效方法：AI 会在哪出错，您就核哪</h3>
+  <p class="sec-desc">这份提示词用 6 份素材实跑过。<b>最要命的两处：车牌不归一导致 3 辆车变 6 辆；油卡与报销重复 ¥2,119 没识别。</b>终版已全部堵住。下面这张表是核验清单——每一行都是 AI 真实出过的错，核验时对着看这几处即可。</p>
+  <div class="tw">
+    <table>
+      <thead><tr><th style="width:52px" class="c">#</th><th style="width:150px">核验点</th><th>AI 曾经怎么错（已修正）</th><th style="width:240px">您核验时看什么</th><th style="width:110px" class="c">风险</th></tr></thead>
+      <tbody>
+        <tr><td class="c">1</td><td><b>车牌归一</b></td><td>按原始字符串分组，6 个键对应 3 辆车；手写本的 A12345 被当成另一辆车</td><td>看「车牌归一对照」sheet 有几种写法、归一后几辆车</td><td class="c"><span class="tag t-red">最严重</span></td></tr>
+        <tr><td class="c">2</td><td><b>油卡与报销重复</b></td><td>8 张报销单与油卡同车同日同金额（¥2,119.33），三份来源相加等于算两次</td><td>看「疑似重复清单」是否非空；金额合计是否未含报销</td><td class="c"><span class="tag t-red">最严重</span></td></tr>
+        <tr><td class="c">3</td><td>ETC 重复扣费</td><td>第 7 行与第 13 行全字段相同（¥22），逐行汇总多算</td><td>看「重复行清单」是否标出原表行号</td><td class="c"><span class="tag t-amber">中</span></td></tr>
+        <tr><td class="c">4</td><td>无单费用</td><td>3-14 凌晨三笔费用（ETC ¥68、油卡 ¥456.50、报销 ¥456.50）落在任何派车单时段外，只标了「无派车单」没串联</td><td>看「无单费用清单」是否关联了手写里程本和报销单</td><td class="c"><span class="tag t-red">高</span></td></tr>
+        <tr><td class="c">5</td><td><b>油耗口径</b></td><td>用「油卡金额 ÷ 里程」算，得 4.61 元/km——这不是油耗；且没剔除无单加油，京A34567 算出 16.7 L/100km</td><td>看是否用升数算；<b>含无单与剔除无单两个数是否都给了</b>（剔除后 9.8，正常）</td><td class="c"><span class="tag t-red">高</span></td></tr>
+        <tr><td class="c">6</td><td>里程交叉核对</td><td>只用了派车单里程，没和手写本比对；手写本 3-14 有 58km 记录但派车单无单据</td><td>看「里程核对」sheet 是否有「有行驶无单据」行</td><td class="c"><span class="tag t-amber">中</span></td></tr>
+        <tr><td class="c">7</td><td>到期预警分档</td><td>没给基准日、没分档、没「已过期」一档——京A12345 年检已过期 3 天无处归类</td><td>看预警表是否有「已过期」档，基准日是不是今天</td><td class="c"><span class="tag t-red">高</span></td></tr>
+        <tr><td class="c">8</td><td>费用分摊</td><td>按报销部门归集，但车辆归属部门 ≠ 用车部门，分摊口径制度未定义</td><td>看分摊结论列是否填「待确认」而非给了结论</td><td class="c"><span class="tag t-gray">边界</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note warn">
+    <b>第 5 条最容易被忽略</b>
+    京A34567 算出来 16.7 L/100km，看着像「车有毛病，建议检修」。实际剔除那笔无单夜间加油后是 9.8，完全正常。
+    <b>AI 报异常、车没问题——误判会导致错误的维修支出。</b>所以核验时一定要看「含无单」和「剔除无单」两个数是否都给了。
+  </div>
+
+  <h3>C1-4 虚拟数据与产出示例（可下载）</h3>
+  <p class="sec-desc">六份素材全部自造脱敏，刻意埋了真实业务里最常见的坑。数据已校准：92# 按 7.72 元/L、95# 按 8.30 元/L 逐笔核对通过，正常车辆百公里油耗 9.5–10.5 L。</p>
+  <div class="grid2">
+    <a class="dl" href="assets/data/C1_vehicle_dispatch.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">派车单明细（OA 导出）</div><div class="ds">10 张 · 埋坑：车牌三种写法</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C1_fuel_card_bill.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">油卡消费明细</div><div class="ds">11 笔 · 埋坑：1 笔凌晨加油无派车单</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C1_etc_detail.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">ETC 通行明细</div><div class="ds">12 笔 · 埋坑：1 笔凌晨通行 + 1 行完全重复</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C1_expense_claim.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">车辆费用报销单</div><div class="ds">9 单 · 埋坑：8 单与油卡重复、1 单无关联派车单</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C1_vehicle_profile.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">车辆档案</div><div class="ds">3 辆 · 埋坑：1 辆车年检已过期 3 天</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C1_driver_mileage_log.pdf" download>
+      <div class="ic pdf">PDF</div>
+      <div class="info"><div class="nm">司机手写里程本（扫描转写）</div><div class="ds">埋坑：车牌简写、1 行涂改、1 行有记录无单据</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C1_ai_output_sample.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">C1 AI 产出示例（9 个 sheet）</div><div class="ds">车牌归一 / 费用台账 / 逐笔归因 / 疑似重复 / 无单费用 / 里程核对 / 到期预警 / 归集依据 / 待确认</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C1_selftest_record.md" download>
+      <div class="ic md">MD</div>
+      <div class="info"><div class="nm">C1 自测记录（完整版）</div><div class="ds">完整自测过程、8 处错误逐条分析、C1/C2/C4 横向结论</div></div>
+      <div class="go">下载</div>
+    </a>
+  </div>
+
+  <h4>AI 跑完长什么样（节选自产出示例）</h4>
+  <div class="tw">
+    <table>
+      <thead><tr><th>车牌</th><th class="c">行驶里程</th><th class="c">油卡升数</th><th class="c">费用合计</th><th class="c">百公里油耗</th><th class="c">剔除无单后</th><th>备注</th></tr></thead>
+      <tbody>
+        <tr><td>京A12345</td><td class="c">1140 km</td><td class="c">108.5 L</td><td class="c">¥992.62</td><td class="c">9.5 L</td><td class="c">9.5 L</td><td>年检已过期 3 天</td></tr>
+        <tr><td>京A23456</td><td class="c">1180 km</td><td class="c">124.0 L</td><td class="c">¥1,018.78</td><td class="c">10.5 L</td><td class="c">10.5 L</td><td></td></tr>
+        <tr style="background:var(--amber-l)"><td>京A34567</td><td class="c">800 km</td><td class="c">133.5 L</td><td class="c">¥1,230.55</td><td class="c" style="background:var(--red-l)"><b>16.7 L</b></td><td class="c" style="background:var(--green-l)"><b>9.8 L</b></td><td>含 3-14 无单加油 55L</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note warn">
+    <b>注意京A34567 这一行</b>
+    16.7 L/100km 看着像车有问题，剔除那笔无单夜间加油后是 9.8 L，完全正常。
+    <b>两个数并排给出，差异来源一目了然——这就是「先剔除无单费用再算油耗」的价值。</b>
+    台账费用合计 ¥3,241.95 与逐笔归因合计完全对齐，零差异。
+  </div>
+
+  <h3>C1-5 如何核对提效</h3>
+  <div class="grid2">
+    <div class="card" style="margin:0">
+      <h4 style="margin-top:0">人工核对重点（按出错概率排）</h4>
+      <table>
+        <tr><th>核对项</th><th>为什么容易错</th></tr>
+        <tr><td><b>疑似重复清单</b></td><td>最值钱的一列。8 单 ¥2,119 是否真重复，须与油卡账单逐笔核</td></tr>
+        <tr><td>无单费用</td><td>3-14 凌晨三笔是否补单、是否该报销，制度 ZD-001 有明确要求</td></tr>
+        <tr><td>车牌归一对照</td><td>确认没把两辆车归成一辆——尤其手写本的简写</td></tr>
+        <tr><td>油耗两个数</td><td>含无单与剔除无单，差异来源是否说得清</td></tr>
+        <tr><td>到期预警</td><td>已过期项是否真的没去年检（也可能年检了没更新档案）</td></tr>
+      </table>
+    </div>
+    <div class="card" style="margin:0">
+      <h4 style="margin-top:0">怎么记提效数据</h4>
+      <table>
+        <tr><th>动作</th><th>怎么做</th></tr>
+        <tr><td>分步骤计时</td><td>拆成找文件 / 读文件 / 对车牌 / 核金额 / 录表格 / 复核六段</td></tr>
+        <tr><td>记重复金额</td><td>疑似重复清单的合计金额是<b>最硬的提效证据</b>——这不是省时间，是避免了错误</td></tr>
+        <tr><td>跑两次</td><td>第一次调提示词，第二次看稳定性。<b>只跑一次的数字说服力不够</b></td></tr>
+        <tr><td>产出物并排</td><td>人工台账 vs AI 台账并排放。<b>领导不看数字看东西</b></td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ ② 资金计划 C2 ═══════════ -->
+<section id="c2">
+  <div class="bhead">
+    <div class="k">板块 ② 资金计划 · 任务 C2</div>
+    <div class="t">次月资金计划汇总与预算执行偏差</div>
+    <div class="d">为什么跑这个：四个部门四种表头，从来没人统一过口径；金额单位、含税口径、科目写法全不一致，汇总靠人工逐行对。跑完直接产出可用的资金计划表和超支预警。</div>
+    <div class="tags">
+      <span class="tag t-green">已实跑验证</span>
+      <span class="tag t-blue">原耗时：1 天/月</span>
+      <span class="tag t-amber">7 类错误已核验并修正</span>
+      <span class="tag t-gray">虚拟数据：4 份自造脱敏素材</span>
+    </div>
+  </div>
+
+  <h3>C2-1 岗位职责：这块活现在在做什么</h3>
+  <div class="ba">
+    <div class="before">
+      <div class="lb">现状痛点</div>
+      <ul>
+        <li>各部门上报表格式各异，表头、金额单位、科目写法都不一样</li>
+        <li>有的部门表里自带「合计」行，直接加会翻倍</li>
+        <li>含税/不含税混用，汇总金额没有意义</li>
+        <li>预算执行进度要问才知，超支事后才发现</li>
+        <li>科目错挂没人查，滚到年末预算分析全错</li>
+      </ul>
+    </div>
+    <div class="after">
+      <div class="lb">AI 接走哪部分</div>
+      <ul>
+        <li>识别并剔除「合计/小计」行，单列已剔除清单</li>
+        <li>金额单位逐行换算并留痕，输出换算前后差额</li>
+        <li>科目按映射表归一，未覆盖的不自行归类</li>
+        <li>含税口径独立成列，口径不明的不填数字</li>
+        <li>预算表与实际明细逐科目比对，差异定位到凭证号</li>
+        <li>按剩余额度占比分三色预警</li>
+      </ul>
+    </div>
+  </div>
+  <div class="note info">
+    <b>边界：AI 不碰什么</b>
+    预算调整、科目口径的最终认定、超支如何处置——必须人拍板。业务宣传费 4 月申报占剩余额度 93.2%（红灯），是压缩申报还是申请预算调整，属管理决策。
+  </div>
+
+  <h3>C2-2 提示词（可直接复制）</h3>
+  <p class="sec-desc">终版提示词，已实跑验证。四个部门上报表 + 预算科目表 + 实际支出明细 + 科目映射表一起发给 AI。<b>最关键的一条：换算前后合计差额不为零就是出错信号</b>——这条让「单位统一」从要求变成可验证的动作。</p>
+  <div class="prompt">
+    <div class="ph">
+      <div class="t"><span class="v v2">终版</span>次月资金计划汇总与预算执行偏差 · 已实跑验证</div>
+      <button class="btn-copy" data-target="p-c2">复制提示词</button>
+    </div>
+    <pre id="p-c2">我给你四类文件：各部门上报表（格式各不相同）、预算科目表、1-3月实际支出明细、科目归一映射表。请按顺序做六件事。
+
+【第一步：单位换算与汇总行识别】
+1. 逐个部门识别金额列的单位（看表头：「金额(元)」「金额（万元）」「金额」）。
+   万元一律 ×10000 换算为元。
+2. 识别并剔除「合计 / 小计 / 总计」行——这类行会被当成明细导致翻倍。
+3. 输出「单位换算与汇总行」表，逐行列明：原始金额、原始单位、换算后金额、换算依据、处理方式。
+4. 已剔除的汇总行单独列，注明原表位置，让我能确认没剔错。
+5. 输出「换算前合计」与「换算后合计」，两者差额不为零即为出错信号，必须在表里写明差额来源。
+
+【第二步：科目归一】
+以「科目归一映射表」为唯一基准，把各部门上报的科目写法归一到预算科目。
+映射表里没有的写法，不得自行归类，标「映射表未覆盖」并单列。
+输出「科目归一对照」表：部门、项目名称、上报写法、归一后科目、科目代码、归一依据。
+
+【第三步：次月资金计划表】
+按部门逐条列出：申报部门、项目名称、归一后科目、科目代码、金额、含税口径、计划付款时间、备注、审批状态。
+- 含税口径不明的（如只给了税率没标含税/不含税），金额列填「口径待确认」，不要填数字
+- 同科目内含税与不含税混用的，单独标出，不做单一合计
+- 备注里带「口头 / 未走流程 / 未审批 / 待定」字样的，审批状态标「未完成审批」，不计入计划合计
+- 备注里带「已发生 / 已计提 / 上期」字样的，标「跨期待确认」
+
+【第四步：预算与实际交叉校验】
+把「预算科目表的 1-3月已执行」与「实际支出明细按科目汇总」逐科目比对。
+差异非零的全部列出，并定位到具体凭证号与摘要。
+一正一负的差异尤其要注意——往往是同一笔钱挂错了科目。
+
+【第五步：预算执行与预警】
+按科目输出：年度预算、1-3月已执行、剩余额度、本月申报、占剩余比例、灯号。
+灯号规则：占剩余额度 ≤30% 正常 / 31–60% 黄灯 / >60% 红灯。
+口径待确认的科目不参与灯号判定，标「待确认」。
+备注栏注明该科目是否含未审批项、是否含跨期待确认项。
+
+【第六步：未完成审批与跨期】
+单列一张表：未完成审批项、跨期待确认项、口径待确认项、口径混用项。
+每条注明原始备注、风险、处理建议。
+
+【硬性要求】
+- 每条记录注明来自哪个文件、哪一行
+- 提取不到的一律填「待确认」，不要写「未注明」也不要留空
+- 金额分三段列示：口径明确且已审批 / 口径待确认 / 未完成审批。三段合计须与各部门原始申报总额一致
+- 输出 Excel：单位换算与汇总行、次月资金计划表、科目归一对照、预算执行与预警、预算实际交叉校验、未完成审批与跨期、待确认清单</pre>
+  </div>
+
+  <h4>傻瓜版（月底临时汇总、不需要预算偏差分析时用）</h4>
+  <p class="sec-desc">三条铁律版，不做预算交叉校验和跨期判断。<b>要做预算执行分析或给领导看，用上面的终版。</b></p>
+  <div class="prompt">
+    <div class="ph">
+      <div class="t"><span class="v">傻瓜版</span>资金计划速汇总 · 三条铁律，不做预算校验</div>
+      <button class="btn-copy" data-target="p-c2-lite">复制提示词</button>
+    </div>
+    <pre id="p-c2-lite">把这几个部门的上报表，汇总成一张资金计划表。
+
+要这些列：申报部门、项目名称、科目、金额、是否含税、计划付款时间、备注。
+
+三条铁律，必须照做：
+1. 每条注明来自哪个部门表的哪一行，我要能翻回去核对。
+2. 提取不到的一律填「待确认」，不要猜，不要写「未注明」，也不要留空。
+3. 有金额单位不一致的、科目写法不统一的、备注里说未审批的，单独列一张表写清楚。
+
+两个必须注意的坑：
+- 部门表里自带的「合计」行要剔除，不然会翻倍
+- 表头写「万元」的金额要 ×10000 换算成元
+
+输出：Excel 汇总表 + 那张单独的异常表。</pre>
+  </div>
+
+  <h3>C2-3 核验提效方法：AI 会在哪出错，您就核哪</h3>
+  <p class="sec-desc">这份提示词用 4 份素材实跑过。<b>v1 提示词已经写了「金额统一成元」，AI 照样把万元当元——因为那是要求，不是校验。</b>终版改成「换算前后合计差额不为零即报错」，问题才解决。</p>
+  <div class="tw">
+    <table>
+      <thead><tr><th style="width:52px" class="c">#</th><th style="width:150px">核验点</th><th>AI 曾经怎么错（已修正）</th><th style="width:240px">您核验时看什么</th><th style="width:110px" class="c">风险</th></tr></thead>
+      <tbody>
+        <tr><td class="c">1</td><td><b>金额单位</b></td><td>市场部单位是「万元」，v1 直接相加，28.7 当成 28.7 元——少算 286,971</td><td>看「换算前后合计差额」是否为零；差额不为零必须写明来源</td><td class="c"><span class="tag t-red">最严重</span></td></tr>
+        <tr><td class="c">2</td><td><b>「合计」行</b></td><td>行政部表末「合计 127,100」被当明细，行政部变成 254,200，整部门翻倍</td><td>看「已剔除汇总行」清单，确认剔的是合计行不是明细</td><td class="c"><span class="tag t-red">最严重</span></td></tr>
+        <tr><td class="c">3</td><td>科目归一</td><td>没提归一，按字面分组会产生重复科目；映射表未覆盖的写法 AI 可能自行归类</td><td>看是否有「映射表未覆盖」标注；<b>AI 不得自行编造映射关系</b></td><td class="c"><span class="tag t-red">高</span></td></tr>
+        <tr><td class="c">4</td><td>含税口径</td><td>财务部三笔只给税率未标含税/不含税（¥81,500）；市场部同科目内含税与不含税混用</td><td>看口径不明的金额列是否填「口径待确认」而非数字</td><td class="c"><span class="tag t-red">高</span></td></tr>
+        <tr><td class="c">5</td><td><b>预算与实际比对</b></td><td>v1 完全没做这层。实际核对发现办公费少 5,500、物业及保洁费多 5,500，定位到记-2026-0321 科目错挂</td><td>看「预算实际交叉校验」sheet 差异是否定位到凭证号；<b>一正一负要重点看</b></td><td class="c"><span class="tag t-red">高</span></td></tr>
+        <tr><td class="c">6</td><td>审批状态</td><td>市场部「答谢活动 5 万」备注「口头同意未走审批」，v1 当正常申报汇总进计划</td><td>看审批状态列是否标「未完成审批」；金额是否未计入计划合计</td><td class="c"><span class="tag t-red">高</span></td></tr>
+        <tr><td class="c">7</td><td>跨期重复</td><td>人资部「劳务派遣 6.6 万」备注「3月已发生，4月结算」，与 3 月凭证 198,000 关系不明</td><td>看是否标「跨期待确认」并提示与 3 月凭证核对</td><td class="c"><span class="tag t-amber">中高</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note warn">
+    <b>第 1、2 条为什么写了要求还错</b>
+    v1 提示词明确写了「金额统一成元」，AI 照做了字面意思，但<b>不会检查自己做没做到</b>。
+    终版改成「输出换算前后合计，差额不为零即报错」——<b>把要求变成可验证的动作</b>。这是所有提示词都该有的思路：不让 AI 保证做对，让它把做的过程摆出来给您看。
+  </div>
+
+  <h3>C2-4 虚拟数据与产出示例（可下载）</h3>
+  <p class="sec-desc">四份素材刻意做了「四个部门四种格式」。预算表与实际明细的差异经过校准——10 个科目里只有 2 个差 5,500（一正一负），正是那笔科目错挂，其余全部对齐。</p>
+  <div class="grid2">
+    <a class="dl" href="assets/data/C2_dept_fund_requests.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">四部门上报表（4 个 sheet）</div><div class="ds">埋坑：合计行、万元单位、只给税率不给口径、口头追加</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C2_budget_chart.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">预算科目表</div><div class="ds">10 个科目 · 含年度预算、已执行、剩余额度、口径说明</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C2_actual_expense.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">1-3 月实际支出明细</div><div class="ds">31 笔 · 埋坑：1 笔办公用品错挂物业及保洁费</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C2_account_mapping.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">科目归一映射表</div><div class="ds">15 条 · 规则资产的雏形，含历史写法与简称</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C2_ai_output_sample.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">C2 AI 产出示例（7 个 sheet）</div><div class="ds">单位换算 / 资金计划 / 科目归一 / 预算预警 / 交叉校验 / 未审批跨期 / 待确认</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C2_selftest_record.md" download>
+      <div class="ic md">MD</div>
+      <div class="info"><div class="nm">C2 自测记录（完整版）</div><div class="ds">完整自测过程、7 处错误逐条分析、C1/C2 横向结论</div></div>
+      <div class="go">下载</div>
+    </a>
+  </div>
+
+  <h4>AI 跑完长什么样（节选自产出示例）</h4>
+  <div class="tw">
+    <table>
+      <thead><tr><th>科目</th><th class="c">年度预算</th><th class="c">1-3月已执行</th><th class="c">剩余额度</th><th class="c">4月申报</th><th class="c">占剩余</th><th class="c">灯号</th></tr></thead>
+      <tbody>
+        <tr style="background:var(--red-l)"><td>业务宣传费</td><td class="c">900,000</td><td class="c">592,000</td><td class="c">308,000</td><td class="c">287,000</td><td class="c"><b>93.2%</b></td><td class="c"><span class="tag t-red">红灯</span></td></tr>
+        <tr style="background:var(--amber-l)"><td>中介服务费</td><td class="c">260,000</td><td class="c">122,000</td><td class="c">138,000</td><td class="c" style="background:var(--amber-l)"><b>口径待确认</b></td><td class="c">—</td><td class="c"><span class="tag t-amber">待确认</span></td></tr>
+        <tr><td>劳务费</td><td class="c">720,000</td><td class="c">573,000</td><td class="c">147,000</td><td class="c">66,000</td><td class="c">44.9%</td><td class="c"><span class="tag t-amber">黄灯</span></td></tr>
+        <tr><td>办公费</td><td class="c">480,000</td><td class="c">119,300</td><td class="c">360,700</td><td class="c">41,100</td><td class="c">11.4%</td><td class="c"><span class="tag t-green">正常</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note bad">
+    <b>「交叉校验」那一 sheet 是这份材料最值钱的部分</b>
+    10 个科目里只有 2 个有差异：办公费少 5,500、物业及保洁费多 5,500，一正一负。
+    定位到同一张凭证：<b>记-2026-0321「办公用品（科目误记）」</b>。
+    这类错会一直滚到年末——办公费看起来执行率低、物业及保洁费偏高，预算分析全错，且没人会回头查。
+    <b>AI 不会自动调账，但能把它指出来。</b>
+  </div>
+
+  <h3>C2-5 如何核对提效</h3>
+  <div class="grid2">
+    <div class="card" style="margin:0">
+      <h4 style="margin-top:0">人工核对重点（按出错概率排）</h4>
+      <table>
+        <tr><th>核对项</th><th>为什么容易错</th></tr>
+        <tr><td><b>换算前后差额</b></td><td>差额不为零必有错。逐部门看是单位问题还是合计行问题</td></tr>
+        <tr><td>已剔除汇总行</td><td>确认剔的是合计行；误剔明细会漏金额</td></tr>
+        <tr><td>交叉校验差异</td><td>一正一负的差异重点核，定位到凭证号后由财务确认是否调账</td></tr>
+        <tr><td>口径待确认项</td><td>财务部三笔 ¥81,500 须补口径，否则不能进合计</td></tr>
+        <tr><td>未完成审批项</td><td>口头同意的支出不能排进现金流</td></tr>
+      </table>
+    </div>
+    <div class="card" style="margin:0">
+      <h4 style="margin-top:0">怎么记提效数据</h4>
+      <table>
+        <tr><th>动作</th><th>怎么做</th></tr>
+        <tr><td>分步骤计时</td><td>拆成收表 / 认格式 / 换算单位 / 归科目 / 核口径 / 录表格 / 复核七段</td></tr>
+        <tr><td>记发现的错</td><td>交叉校验发现的科目错挂是<b>最硬的证据</b>——这不是省时间，是避免了滚到年末的错账</td></tr>
+        <tr><td>跑两次</td><td>换一批部门数据再跑一次，看口径是否稳定</td></tr>
+        <tr><td>沉淀映射表</td><td>每次遇到「映射表未覆盖」的写法就补进去——<b>这就是第三层规则资产</b></td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ ③ 招投标 B1 ═══════════ -->
+<section id="b1">
+  <div class="bhead">
+    <div class="k">板块 ③ 招投标采购 · 任务 B1</div>
+    <div class="t">招标文件解读与评分项拆解</div>
+    <div class="d">为什么选这个：纯规则提取，AI 最擅长；是标书工作里最耗时的前置环节，做完这一步，编制和审核都跟着受益。</div>
+    <div class="tags">
+      <span class="tag t-green">已实跑验证</span>
+      <span class="tag t-blue">原耗时：2–4 小时/份</span>
+      <span class="tag t-amber">8 类错误已核验并修正</span>
+      <span class="tag t-gray">虚拟数据：公开招标文件 63 页</span>
+    </div>
+  </div>
+
+  <h3>B1-1 岗位职责：这块活现在在做什么</h3>
+  <div class="ba">
+    <div class="before">
+      <div class="lb">现状痛点</div>
+      <ul>
+        <li>招标文件逐页研读找评分项、找资格要求</li>
+        <li>废标条款散落在文件各处，漏一条就是废标</li>
+        <li>资质材料散在各处，用时到处找</li>
+        <li>标书编制周期长，漏项返工</li>
+        <li>分值算不清，客观分主观分混着看，策略无从谈起</li>
+      </ul>
+    </div>
+    <div class="after">
+      <div class="lb">AI 接走哪部分</div>
+      <ul>
+        <li>提取条款与评分项，拆成结构化清单，逐条标页码</li>
+        <li>三类废标风险合并成一份清单，逐条标后果与所需材料</li>
+        <li>区分客观分/主观分，汇总客观分满分材料清单</li>
+        <li>单列「得 0 分」类惩罚性条款</li>
+        <li>时间节点成表，含分钟级节点</li>
+      </ul>
+    </div>
+  </div>
+  <div class="note info">
+    <b>边界：AI 不碰什么</b>
+    报价策略、资质是否满足、最终是否投标——由人决定。AI 给的是「这份标怎么拿分、哪些地方会废标」，不是「该不该投、报多少」。
+  </div>
+
+  <h3>B1-2 提示词（可直接复制）</h3>
+  <p class="sec-desc">终版提示词，已实跑验证。直接上传招标文件 PDF 即可，<b>无需再调</b>。最关键的一条约束是「照文件实际结构来」——不要套用商务分/技术分这类文件里没有的分类。</p>
+  <div class="prompt">
+    <div class="ph">
+      <div class="t"><span class="v v2">终版</span>招标文件解读与评分项拆解 · 已实跑验证</div>
+      <button class="btn-copy" data-target="p-b1-v2">复制提示词</button>
+    </div>
+    <pre id="p-b1-v2">这是一份招标文件，请帮我做五件事：
+
+1. 提取项目基本信息：项目名称、项目编号、采购人、采购代理机构、预算金额、
+   最高限价、投标截止时间、开标时间与方式、投标保证金（明确写「不收取」的
+   要与「未提及」区分）、投标有效期、履约保证金、付款方式、合同履行期限。
+
+2. 拆解评分办法，严格按招标文件自身的分部方式列出（不要套用"商务分/技术分"
+   等文件未使用的分类；文件未划分的，标注「文件未划分」）。字段包括：
+   分部、评分项、评分标准、分值（区间形式要保留，并注明满分为区间上限）、
+   客观分/主观分、需要的证明材料。
+   按分值从高到低排序，标出权重最大的三项。
+
+3. 生成一份「废标风险清单」，合并三类来源：
+   - 资格审查项
+   - 符合性检查项
+   - 其他散落的无效投标条款（超限价、联合体、分包、下载渠道、格式要求等）
+   每条注明：要求内容、来源章节、不满足的后果、我方需准备的证明材料。
+
+4. 单独列出所有带「得 0 分」「不予计分」「无效投标」「不予受理」字样的
+   惩罚性条款。
+
+5. 标出所有带时间节点的条款，生成时间表（含获取文件、踏勘、澄清答疑、
+   投标截止、开标解密、公示期、投标有效期、保证金收退）。
+
+硬性要求：
+- 每条注明出自招标文件第几页或第几章节
+- 评分项分值合计须与招标文件声明的总分核对，不一致的单独标出
+- 识别不出来的条款标注「原文未明确」，不要推测
+- 如技术规格/采购需求指向外部附件而本次未提供，必须明确标注
+  「附件未提供，需单独获取」，不得据评分表反推内容
+- 同一事项在商务条款与合同条款重复出现的，只记一次并注明两处出处
+- 客观分项单独汇总一份「客观分满分材料清单」</pre>
+  </div>
+
+  <h4>傻瓜版（快速判断这份标值不值得投入时用）</h4>
+  <p class="sec-desc">只拆评分项和废标项，不做客观分汇总和惩罚条款单列。<b>真要投标，用上面的终版。</b></p>
+  <div class="prompt">
+    <div class="ph">
+      <div class="t"><span class="v">傻瓜版</span>招标速读 · 三条铁律，只回答「怎么拿分、怎么废标」</div>
+      <button class="btn-copy" data-target="p-b1-lite">复制提示词</button>
+    </div>
+    <pre id="p-b1-lite">这是一份招标文件，帮我做两件事。
+
+1. 评分项表：按文件自己的分部方式列（文件没划分就写「文件未划分」），列要有：
+   评分项、评分标准、分值（区间照抄）、客观分还是主观分、要什么证明材料。
+
+2. 废标风险表：把资格审查项、符合性检查项、其他无效投标条款合成一张表，
+   每条写：要求内容、出自第几页、不满足会怎样。
+
+三条铁律，必须照做：
+1. 每条注明出自第几页或第几章节，我要能翻回去核对。
+2. 提取不到的一律填「待确认」，不要猜，不要写「未提及」，也不要留空。
+3. 评分项分值合计要和文件声明的总分对一下，对不上单独写出来。
+
+输出：Excel 两张表。</pre>
+  </div>
+
+  <h3>B1-3 核验提效方法：AI 会在哪出错，您就核哪</h3>
+  <p class="sec-desc">这份提示词我们用一份 63 页的公开招标文件实跑过。条款提取准确率很高——招标文件本身就是结构化的。<b>但第一版栽在结构假设上</b>：它假设招标文件按「商务分/技术分」组织、实质性条款集中在一章，真实文件五花八门，这个假设会翻车。终版已改为「照文件实际结构来」。下表是<b>给您的核验清单</b>。</p>
+  <div class="tw">
+    <table>
+      <thead><tr><th style="width:52px" class="c">#</th><th style="width:170px">核验点</th><th>AI 曾经怎么错（已修正）</th><th style="width:240px">您核验时看什么</th><th style="width:110px" class="c">风险</th></tr></thead>
+      <tbody>
+        <tr><td class="c">1</td><td><b>废标条款是否齐全</b></td><td>只提了资格审查 4 项，漏掉符合性检查 4 项（开标一览表/分项报价表/服务承诺函/中小企业声明函）</td><td><b>拿 AI 的废标清单和文件里「资格审查表 + 符合性检查表」原文逐条对</b></td><td class="c"><span class="tag t-red">最危险</span></td></tr>
+        <tr><td class="c">2</td><td>外挂附件</td><td>采购需求正文不在 PDF 里（是外挂 docx），AI 可能据评分表反推需求内容</td><td>看是否标注「附件未提供，需单独获取」；<b>绝不让它反推</b></td><td class="c"><span class="tag t-red">最严重</span></td></tr>
+        <tr><td class="c">3</td><td>分类是否有依据</td><td>文件按五部分组织、从没提过「商务分/技术分」，AI 却自行归了类</td><td>看是否按文件原分部列出；文件没划分的应标「文件未划分」</td><td class="c"><span class="tag t-red">高</span></td></tr>
+        <tr><td class="c">4</td><td><b>客观分/主观分</b></td><td>评分表明确标了客观分主观分，第一版没提这个字段</td><td>看是否分开标注，并汇总出「客观分满分材料清单」</td><td class="c"><span class="tag t-red">高</span></td></tr>
+        <tr><td class="c">5</td><td>惩罚性条款</td><td>漏了「照抄采购需求，或出现其他项目名称，本部分得 0 分」这类否决性条款</td><td>看是否单列所有带「得 0 分」「不予计分」「无效投标」的条款</td><td class="c"><span class="tag t-red">高</span></td></tr>
+        <tr><td class="c">6</td><td>分值合计</td><td>分值写成「0～6」「0～30」区间，可能被填成 0 或 6</td><td>看区间是否保留、合计是否与文件声明总分一致</td><td class="c"><span class="tag t-amber">中</span></td></tr>
+        <tr><td class="c">7</td><td>保证金表述</td><td>文件明确「不收取投标保证金」，容易被填成「未提及」或留空</td><td>看「不收取」与「未提及」是否区分开</td><td class="c"><span class="tag t-amber">中</span></td></tr>
+        <tr><td class="c">8</td><td>重复条款</td><td>履约保证金在商务条款和合同条款各讲一次，被提取成两笔</td><td>看是否只记一次并注明两处出处</td><td class="c"><span class="tag t-gray">低</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note bad">
+    <b>第 1 条是这份材料里最该记住的一句</b>
+    废标条款漏一条就是废标，代价远超提效收益。所以核验时<b>不要相信 AI 的完整性，要拿原文的检查表逐条对</b>——这是 AI 帮不上忙、必须人做的一步。
+  </div>
+
+  <h3>B1-4 虚拟数据与产出示例（可下载）</h3>
+  <div class="grid2">
+    <a class="dl" href="assets/data/tender_beijing_zangyiyuan_63p.pdf" download>
+      <div class="ic pdf">PDF</div>
+      <div class="info"><div class="nm">虚拟数据 ① 公开招标文件（63 页）</div><div class="ds">北京藏医院物业项目 ZC-CZB26028，含资格审查项与评分标准</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/B1_ai_output_sample.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">B1 AI 产出示例（6 个 sheet）</div><div class="ds">基本信息 / 评分项拆解 / 废标风险 / 惩罚性条款 / 客观分材料 / 时间节点</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/B1_selftest_record.md" download>
+      <div class="ic md">MD</div>
+      <div class="info"><div class="nm">B1 自测记录（完整版）</div><div class="ds">完整自测过程、8 处错误逐条分析、与 A1 横向对比</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/skill/workbuddy-pdf-skill.zip" download>
+      <div class="ic zip">ZIP</div>
+      <div class="info"><div class="nm">配套 skill：PDF 读取理解</div><div class="ds">workbuddy-pdf v0.2.0 · 提取文字/表格/页面图像，只读不编辑</div></div>
+      <div class="go">下载</div>
+    </a>
+  </div>
+
+  <h4>AI 跑完长什么样（节选自产出示例）</h4>
+  <div class="tw">
+    <table>
+      <thead><tr><th>分部（按文件原文）</th><th>评分项</th><th class="c">分值</th><th class="c">客观/主观</th><th>备注</th></tr></thead>
+      <tbody>
+        <tr><td>第五部分 价格分</td><td>价格分</td><td class="c">0～30</td><td class="c"><span class="tag t-blue">客观分</span></td><td>权重第 1</td></tr>
+        <tr><td>第三部分 物业服务方案</td><td>物业服务方案完整性</td><td class="c">0～20</td><td class="c"><span class="tag t-blue">客观分</span></td><td>权重第 2</td></tr>
+        <tr><td>第二部分 项目组织实施方案</td><td>项目组织实施方案完整性</td><td class="c">0～18</td><td class="c"><span class="tag t-blue">客观分</span></td><td>权重第 3</td></tr>
+        <tr style="background:var(--amber-l)"><td>第二部分 项目组织实施方案</td><td>项目组织实施方案科学合理性</td><td class="c">0～6</td><td class="c"><span class="tag t-amber">主观分</span></td><td><b>照抄采购需求得 0 分</b></td></tr>
+        <tr><td colspan="2"><b>合计</b></td><td class="c"><b>100</b></td><td class="c" colspan="2"><b>客观分 88 / 主观分 12</b></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note ok">
+    <b>这一行是这份提示词的价值所在</b>
+    「客观分 88 / 主观分 12」——客观分是<b>凑齐材料就能拿满</b>的确定性分，策略上应该优先保；主观分是评委给的弹性分，且踩了「照抄采购需求」直接归零。
+    把这两类分开，标书编制就从「写方案」变成「按清单收材料 + 避开惩罚条款」。不做这个区分，等于只拆了分值、没拆策略。
+  </div>
+
+  <h3>B1-5 如何核对提效</h3>
+  <div class="card">
+    <table>
+      <tr><th style="width:180px">核对项</th><th>怎么核</th><th style="width:230px">漏了会怎样</th></tr>
+      <tr><td><b>废标条款是否漏判</b></td><td>把 AI 的废标风险清单和招标文件「资格审查表 + 符合性检查表」原文逐条对一遍</td><td>漏一条就是废标，代价远超提效收益</td></tr>
+      <tr><td><b>分值合计</b></td><td>AI 产出的分值合计须与文件声明总分一致（示例里 100 分已自动核对）</td><td>分值算错，策略整个跑偏</td></tr>
+      <tr><td>时间节点</td><td>重点核分钟级节点（示例里「开封后 10 分钟内确认报价」最易漏）</td><td>错过节点直接出局</td></tr>
+      <tr><td>资质要求</td><td>是否误读；有没有把「不收取」看成「未提及」</td><td>白准备材料或漏准备材料</td></tr>
+      <tr><td>外挂附件</td><td>AI 标注「附件未提供」的，必须单独去获取，<b>不能让它据评分表反推</b></td><td>按推测需求做标书，履约争议</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ═══════════ ④ 低耗品 C4 ═══════════ -->
+<section id="c4">
+  <div class="bhead">
+    <div class="k">板块 ④ 文具及低耗品 · 任务 C4</div>
+    <div class="t">领用登记结构化与库存水位分析</div>
+    <div class="d">为什么跑这个：手写登记里同一个物品有五种写法，消耗趋势根本算不出来；库存核对要做两层，混为一谈就会把「登记漏了」误判成「东西少了」。</div>
+    <div class="tags">
+      <span class="tag t-green">已实跑验证</span>
+      <span class="tag t-blue">原耗时：半天/季度</span>
+      <span class="tag t-amber">7 类错误已核验并修正</span>
+      <span class="tag t-gray">虚拟数据：5 份自造脱敏素材</span>
+    </div>
+  </div>
+
+  <h3>C4-1 岗位职责：这块活现在在做什么</h3>
+  <div class="ba">
+    <div class="before">
+      <div class="lb">现状痛点</div>
+      <ul>
+        <li>领用靠手写登记，物品名称写法五花八门</li>
+        <li>库存数量无法实时查看，买了才发现还有</li>
+        <li>单位混用（箱/包/盒），数量对不上</li>
+        <li>盘点差异原因说不清，是漏登记还是真丢了</li>
+        <li>报废处理无标准流程，制度里那条是空的</li>
+      </ul>
+    </div>
+    <div class="after">
+      <div class="lb">AI 接走哪部分</div>
+      <ul>
+        <li>物品名称按主数据归一，输出写法对照表</li>
+        <li>单位按主数据换算关系换算，过程留痕</li>
+        <li>识别重复申领、无签字领用、主数据未覆盖</li>
+        <li>库存两层核对：账面vs推算、账面vs实盘</li>
+        <li>采购单价与参考价比对，涨幅超阈值标出</li>
+        <li>按实盘数判断水位，生成采购建议</li>
+      </ul>
+    </div>
+  </div>
+  <div class="note info">
+    <b>边界：AI 不碰什么</b>
+    报废审批、采购决策、盘亏如何处理——必须人拍板。制度 ZD-005 第十一条（报废）原文标注「待补充」，AI 无依据可引。
+  </div>
+
+  <h3>C4-2 提示词（可直接复制）</h3>
+  <p class="sec-desc">终版提示词，已实跑验证。<b>最关键的一条是「库存核对必须分两层」</b>——账面vs推算指向登记环节漏记，账面vs实盘指向实物管理不到位，两种问题混成一个数字，整改方向就错了。</p>
+  <div class="prompt">
+    <div class="ph">
+      <div class="t"><span class="v v2">终版</span>低耗品领用结构化与库存水位分析 · 已实跑验证</div>
+      <button class="btn-copy" data-target="p-c4">复制提示词</button>
+    </div>
+    <pre id="p-c4">我给你五个文件：物品主数据、领用登记表、手写领用单扫描件、采购记录、月末盘点表。请按顺序做六件事。
+
+【第一步：物品名称归一】
+领用登记里的物品名称是手写的，同一物品有多种写法（A4打印纸 / A4 纸 / 打印纸A4 70g / A4纸 / A4 打印纸）。
+以「物品主数据」为唯一基准归一。
+输出「名称归一对照」表：手写写法 → 物品编码 → 物品名称 → 出现笔数 → 归一依据。
+主数据里没有的物品，不得自行归类，标「主数据未覆盖」并单列。
+
+【第二步：单位换算】
+按主数据的「计量单位」与「换算关系」统一单位。
+逐行留痕：原始数量、原始单位、换算后数量、换算后单位、换算依据。
+主数据没有换算关系的单位，不得自行假设倍数，标「待确认」。
+输出「换算前合计」与「换算后合计」，差额不为零即为出错信号。
+
+【第三步：领用明细结构化】
+逐条输出：登记日期、领用人、部门（简称归一为全称）、物品编码、物品名称、数量、单位、用途、状态。
+状态判定：
+- 领用人为空或手写单签字栏空白的，标「无效领用」，不计入库存扣减
+- 同部门 + 同日 + 同物品的，标「疑似重复」，并关联手写单单号
+- 主数据未覆盖的，标「主数据未覆盖」
+- 单位已换算的，标「有效（已换算）」
+
+【第四步：库存两层核对 —— 这一步最关键】
+第一层：账面 vs 推算应有（期初库存 + 采购 − 登记领用）
+  差异非零指向「登记环节漏记」，定位到具体物品与差额数量。
+第二层：实盘 vs 账面
+  差异非零指向「实物管理不到位」，即盘亏。
+两层差异必须分别成表、各自注明含义，不要合并成一个数字。
+
+【第五步：异常清单】
+单列：疑似重复申领、无效领用、主数据未覆盖、未登记领用、盘亏、采购单价上涨。
+每条注明依据（手写单单号 / 制度条款 / 盘点表备注）、风险、处理建议。
+
+【第六步：消耗分析与采购建议】
+按物品输出：本期消耗、单位、实盘库存、安全库存、是否低于安全库存、消耗金额、采购建议。
+水位判断统一用实盘数，不是账面数——实物才是真库存。
+主数据缺失的物品标「无安全库存基准」，不给采购建议。
+采购单价与主数据参考价比对，涨幅超 5% 的标出；参考价是否更新属人工决策，标「待确认」。
+
+【硬性要求】
+- 每条记录注明来自哪个文件、哪一行
+- 提取不到的一律填「待确认」，不要写「未注明」也不要留空
+- 消耗金额按主数据参考价计算；参考价已过期的物品标注出来
+- 输出 Excel：名称归一对照、单位换算留痕、领用明细结构化、库存两层核对、异常清单、消耗与采购建议、待确认清单</pre>
+  </div>
+
+  <h4>傻瓜版（临时查某个物品还有多少、快速估消耗时用）</h4>
+  <p class="sec-desc">三条铁律版，不做两层核对和单价比对。<b>做季度盘点、要处理盘亏，用上面的终版。</b></p>
+  <div class="prompt">
+    <div class="ph">
+      <div class="t"><span class="v">傻瓜版</span>低耗品速查 · 三条铁律，不做两层核对</div>
+      <button class="btn-copy" data-target="p-c4-lite">复制提示词</button>
+    </div>
+    <pre id="p-c4-lite">把这份领用登记表和库存表，整理成一张低耗品台账。
+
+要这些列：物品名称、物品编码、本期领用数量、单位、当前库存、是否需要采购。
+
+三条铁律，必须照做：
+1. 每条注明来自哪个文件哪一行，我要能翻回去核对。
+2. 提取不到的一律填「待确认」，不要猜，不要写「未注明」，也不要留空。
+3. 有物品名称写法不统一的、单位不一致的、没签字的、重复申领的，单独列一张表写清楚。
+
+两个必须注意的坑：
+- 物品名称写法很多（A4打印纸 / A4 纸 / A4纸），要先按物品主数据归一
+- 单位有「箱」和「包」混用，按主数据的换算关系换算（1箱=8包）
+
+输出：Excel 台账 + 那张单独的异常表。</pre>
+  </div>
+
+  <h3>C4-3 核验提效方法：AI 会在哪出错，您就核哪</h3>
+  <p class="sec-desc">这份提示词用 5 份素材实跑过。<b>最要命的是名称不归一——16 种写法对应 8 个物品，A4 打印纸看起来只消耗 13 包，实际 69 包。</b>终版已全部堵住。</p>
+  <div class="tw">
+    <table>
+      <thead><tr><th style="width:52px" class="c">#</th><th style="width:150px">核验点</th><th>AI 曾经怎么错（已修正）</th><th style="width:240px">您核验时看什么</th><th style="width:110px" class="c">风险</th></tr></thead>
+      <tbody>
+        <tr><td class="c">1</td><td><b>物品名称归一</b></td><td>按名称直接分组，16 个键对应 8 个物品；A4 打印纸拆成 5 个「物品」，签字笔拆成 3 个</td><td>看「名称归一对照」有几种写法、归一后几个物品；未覆盖的是否单列</td><td class="c"><span class="tag t-red">最严重</span></td></tr>
+        <tr><td class="c">2</td><td><b>单位换算</b></td><td>3-23 一行写「2 箱」其他写「包」，v1 直接相加得 57 包，正确是 69 包——少算 14 包，占总消耗 20%</td><td>看「单位换算留痕」是否注明换算依据；主数据无换算关系的是否标待确认</td><td class="c"><span class="tag t-red">最严重</span></td></tr>
+        <tr><td class="c">3</td><td>重复申领</td><td>3-20 同部门同日同物品两笔（12 包 + 8 包），金额不同所以按常规判据查不出；手写单单号相同（No. 0047）</td><td>看是否关联了手写单单号；<b>只标注不自动合并</b>——是否真重复由人确认</td><td class="c"><span class="tag t-amber">中</span></td></tr>
+        <tr><td class="c">4</td><td>无效领用</td><td>3-24 领用人未签字的 5 盒签字笔被计入消耗；制度 ZD-005 第七条明确「未签字的领用单视为无效」</td><td>看是否标「无效领用」且未计入库存扣减</td><td class="c"><span class="tag t-red">高</span></td></tr>
+        <tr><td class="c">5</td><td><b>库存两层核对</b></td><td>v1 只做「账面vs实盘」一层。实际文件夹账实相符但台账漏记 5 个，A4 纸台账自洽但实物少 3 包——两种问题混成一个数字</td><td>看是否有两张差异表、各自注明含义；<b>混为一谈整改方向就错了</b></td><td class="c"><span class="tag t-red">最易误判</span></td></tr>
+        <tr><td class="c">6</td><td>采购单价上涨</td><td>A4 纸涨 10.7%、硒鼓涨 15%，主数据参考价仍是旧价，采购比价无基准</td><td>看是否与主数据参考价比对并标涨幅；参考价是否更新标「待确认」</td><td class="c"><span class="tag t-amber">中</span></td></tr>
+        <tr><td class="c">7</td><td>水位判断口径</td><td>用账面数判断水位；会议室白板笔账面 30、实盘 24，都低于安全库存 48，但采购建议应基于实盘</td><td>看水位判断用的是实盘数；主数据缺失的是否标「无安全库存基准」</td><td class="c"><span class="tag t-amber">中</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note warn">
+    <b>第 5 条是这块活最值得记住的</b>
+    <b>账面 vs 推算</b>（期初+采购−登记领用）差异 = 登记环节漏记。文件夹推算 165、账面 160，差 5 个，但账实相符——问题在登记。
+    <b>账面 vs 实盘</b>差异 = 实物管理不到位。A4 纸台账自洽，但实物少 3 包——问题在实物。
+    v1 只做一层，这两种问题混成一个「盘亏」数字，<b>整改方向就错了</b>：去查谁丢了东西，其实该查的是谁没登记。
+  </div>
+
+  <h3>C4-4 虚拟数据与产出示例（可下载）</h3>
+  <p class="sec-desc">五份素材刻意做了「同一物品五种写法」。库存数据经过校准——9 个物品里只有 1 个第一层差异（文件夹 -5）、3 个第二层差异，含义分明。</p>
+  <div class="grid2">
+    <a class="dl" href="assets/data/C4_item_master.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">物品主数据</div><div class="ds">8 项 · 含换算关系（1箱=8包）、安全库存、期初库存</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C4_issue_log.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">领用登记表</div><div class="ds">23 笔 · 埋坑：A4 纸 5 种写法、1 笔写「箱」、1 笔无领用人、1 笔重复</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C4_handwritten_issue_slip.pdf" download>
+      <div class="ic pdf">PDF</div>
+      <div class="info"><div class="nm">手写领用单（扫描转写）</div><div class="ds">埋坑：单号相同疑拆分登记、1 行未签字、4 种 A4 纸写法</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C4_purchase_record.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">采购记录</div><div class="ds">10 笔 · 埋坑：2 个物品单价上涨 10.7% / 15%</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C4_stock_count.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">3 月末盘点表</div><div class="ds">9 项 · 埋坑：1 项账面与推算差 5、3 项盘亏、1 项主数据无记录</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C4_ai_output_sample.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">C4 AI 产出示例（7 个 sheet）</div><div class="ds">名称归一 / 单位换算 / 领用明细 / 两层核对 / 异常清单 / 消耗采购 / 待确认</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C4_selftest_record.md" download>
+      <div class="ic md">MD</div>
+      <div class="info"><div class="nm">C4 自测记录（完整版）</div><div class="ds">完整自测过程、7 处错误逐条分析、C1/C2/C4 横向结论</div></div>
+      <div class="go">下载</div>
+    </a>
+  </div>
+
+  <h4>AI 跑完长什么样（节选自产出示例）</h4>
+  <div class="tw">
+    <table>
+      <thead><tr><th>物品</th><th class="c">期初</th><th class="c">采购</th><th class="c">登记领用</th><th class="c">推算应有</th><th class="c">账面</th><th class="c">第一层差</th><th class="c">实盘</th><th class="c">第二层差</th><th>含义</th></tr></thead>
+      <tbody>
+        <tr style="background:var(--amber-l)"><td>文件柜文件夹</td><td class="c">200</td><td class="c">0</td><td class="c">35</td><td class="c">165</td><td class="c">160</td><td class="c" style="background:var(--red-l)"><b>-5</b></td><td class="c">160</td><td class="c">0</td><td><b>有 5 个领用未登记</b>（账实相符）</td></tr>
+        <tr><td>A4 打印纸</td><td class="c">17</td><td class="c">140</td><td class="c">69</td><td class="c">88</td><td class="c">88</td><td class="c">0</td><td class="c">85</td><td class="c" style="background:var(--amber-l)"><b>-3</b></td><td>盘亏 3 包（台账自洽）</td></tr>
+        <tr><td>硒鼓</td><td class="c">0</td><td class="c">18</td><td class="c">2</td><td class="c">16</td><td class="c">16</td><td class="c">0</td><td class="c">14</td><td class="c" style="background:var(--amber-l)"><b>-2</b></td><td>盘亏 2 支</td></tr>
+        <tr><td>会议室白板笔</td><td class="c">48</td><td class="c">0</td><td class="c">18</td><td class="c">30</td><td class="c">30</td><td class="c">0</td><td class="c">24</td><td class="c" style="background:var(--red-l)"><b>-6</b></td><td>盘亏 6 支，低于安全库存</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note ok">
+    <b>这张表是两层核对的全部价值</b>
+    文件夹：<b>账实相符，但台账漏记 5 个</b> → 问题在登记环节，去查谁没登记。
+    A4 纸：<b>台账自洽，但实物少 3 包</b> → 问题在实物管理，去查东西去哪了。
+    <b>同样是「差异」，一个该查登记，一个该查实物。</b>合成一个数字就什么都查不出来。
+  </div>
+
+  <h3>C4-5 如何核对提效</h3>
+  <div class="grid2">
+    <div class="card" style="margin:0">
+      <h4 style="margin-top:0">人工核对重点（按出错概率排）</h4>
+      <table>
+        <tr><th>核对项</th><th>为什么容易错</th></tr>
+        <tr><td><b>名称归一对照</b></td><td>确认没把两个物品归成一个——尤其简称</td></tr>
+        <tr><td>单位换算留痕</td><td>确认「箱→包」用的是主数据的换算关系，不是 AI 猜的倍数</td></tr>
+        <tr><td>两层差异分别看</td><td>第一层查登记、第二层查实物，<b>不要混着处理</b></td></tr>
+        <tr><td>疑似重复申领</td><td>关联手写单单号判断；是否真重复由人确认</td></tr>
+        <tr><td>无效领用</td><td>未签字的是补签还是作废，AI 无权判定</td></tr>
+      </table>
+    </div>
+    <div class="card" style="margin:0">
+      <h4 style="margin-top:0">怎么记提效数据</h4>
+      <table>
+        <tr><th>动作</th><th>怎么做</th></tr>
+        <tr><td>分步骤计时</td><td>拆成收单 / 认物品 / 换算单位 / 对库存 / 录表格 / 复核六段</td></tr>
+        <tr><td>记名称归一量</td><td>16 种写法归一到 8 个物品——<b>这是提效的前提，不是提效本身</b></td></tr>
+        <tr><td>记发现的漏登记</td><td>文件夹 5 个未登记领用是<b>最硬的证据</b>：不是省时间，是补上了看不见的缺口</td></tr>
+        <tr><td>跑两次</td><td>换一批领用单再跑，看归一是否稳定</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ ⑤ 合同 A1 ═══════════ -->
+<section id="a1">
+  <div class="bhead">
+    <div class="k">板块 ⑤ 合同管理 · 任务 A1</div>
+    <div class="t">合同台账整理与到期预警</div>
+    <div class="d">为什么选这个：规则明确、结果可核、有历史数据可比对；预警结果可以直接给领导看；同时覆盖合同管理板块，后面续签、履约评估都接着受益。</div>
+    <div class="tags">
+      <span class="tag t-green">已实跑验证</span>
+      <span class="tag t-blue">原耗时：半天到一天</span>
+      <span class="tag t-amber">7 类错误已核验并修正</span>
+      <span class="tag t-gray">虚拟数据：2 份自造脱敏合同</span>
+    </div>
+  </div>
+
+  <h3>A1-1 岗位职责：这块活现在在做什么</h3>
+  <div class="ba">
+    <div class="before">
+      <div class="lb">现状痛点</div>
+      <ul>
+        <li>合同散在各部门文件夹，到期靠人工记忆</li>
+        <li>倒签风险：流程走完日期对不上，事后才发现</li>
+        <li>合同审查排期长、标准不统一</li>
+        <li>履约评估靠人肉标注、Excel 反复透视</li>
+        <li>审计问「这份合同金额含不含税」，要翻原文</li>
+      </ul>
+    </div>
+    <div class="after">
+      <div class="lb">AI 接走哪部分</div>
+      <ul>
+        <li>批量读合同建台账，字段逐条标出处</li>
+        <li>到期自动排序标灯号，生成提醒清单</li>
+        <li>日期逻辑校验，标出双方签署日期异常</li>
+        <li>识别补充协议、续期条款、附件金额冲突</li>
+        <li>缺失字段统一标「待确认」，生成可派活清单</li>
+      </ul>
+    </div>
+  </div>
+  <div class="note info">
+    <b>边界：AI 不碰什么</b>
+    合同条款的商务判断、是否续签、报价涨不涨——必须人拍板。AI 给的是「哪些合同要到期了、哪些字段有问题」，不是「该不该续签」。
+  </div>
+
+  <h3>A1-2 提示词（可直接复制）</h3>
+  <p class="sec-desc">终版提示词，已实跑验证。复制后把合同文件放进一个文件夹，直接发给 AI 即可，<b>无需再调</b>。六项核心项全部写进去了：字段拆列、交叉校验、不确定就说不确定、每条标出处、风险单列成表、基准日用今天。</p>
+  <div class="prompt">
+    <div class="ph">
+      <div class="t"><span class="v v2">终版</span>合同台账整理与到期预警 · 已实跑验证</div>
+      <button class="btn-copy" data-target="p-a1-v2">复制提示词</button>
+    </div>
+    <pre id="p-a1-v2">读取这个文件夹里的所有合同文件，帮我做四件事：
+
+1. 提取每份合同的关键字段，生成合同台账表格，字段包括：
+   合同编号、合同名称、对方单位（全称）、合同金额、金额口径（含税/不含税）、
+   甲方签订日期、乙方签订日期、有效期起、有效期止、付款方式、
+   经办部门、存放位置、来源文件及条款号。
+
+2. 单独识别并列出三类特殊条款：
+   - 补充协议/变更协议：列出它改变了主合同的哪些字段（金额、范围、期限）
+   - 自动续期/展期条款：说明是否影响实际到期日
+   - 附件与正文金额不一致：列出正文金额、附件金额、差异
+
+3. 按到期日排序并标灯号（基准日用今天的日期）：
+   - 90 天内到期 → 红灯
+   - 91–180 天 → 黄灯
+   - 180 天以上 → 正常
+   - 已过期 → 单独标注「已过期」，并注明是否可能已续期
+
+4. 生成两份清单：
+   - 到期提醒清单：需提前启动续签或重新招标的合同
+   - 待确认清单：所有缺失字段、日期异常、口径不明的项，逐条写明
+     「合同编号 + 字段名 + 为什么无法确定」
+
+硬性要求：
+- 每条记录注明信息来自哪份文件的第几条或哪个章节
+- 提取不到的字段一律填「待确认」，不要写「未注明」或留空
+- 金额口径不明的，金额列填「口径待确认」，不要填数字
+- 甲方与乙方签订日期不一致的，标注「日期异常」并同时列出两个日期
+- 识别简称与全称的对照关系
+- 输出 Excel 表格 + 两份清单</pre>
+  </div>
+
+  <h4>傻瓜版（日常少量合同、临时查一份时用）</h4>
+  <p class="sec-desc">三条铁律版，够用但不做交叉校验。<b>批量做台账、要给领导看或进审计，用上面的终版。</b></p>
+  <div class="prompt">
+    <div class="ph">
+      <div class="t"><span class="v">傻瓜版</span>合同台账 · 三条铁律，不做交叉校验</div>
+      <button class="btn-copy" data-target="p-a1-lite">复制提示词</button>
+    </div>
+    <pre id="p-a1-lite">把这个文件夹里的合同，整理成一份合同台账。
+
+要这些列：合同编号、合同名称、对方单位（全称）、合同金额、金额口径（含税/不含税）、
+甲方签订日期、乙方签订日期、有效期起、有效期止、付款方式、经办部门、存放位置。
+
+三条铁律，必须照做：
+1. 每条注明来自哪份合同第几条，我要能翻回去核对。
+2. 提取不到的一律填「待确认」，不要猜，不要写「未注明」，也不要留空。
+3. 有补充协议、自动续期、附件与正文金额不一致的，单独列一张表写清楚。
+
+输出：Excel 台账 + 那张单独的异常表。</pre>
+  </div>
+
+  <h3>A1-3 核验提效方法：AI 会在哪出错，您就核哪</h3>
+  <p class="sec-desc">这份提示词我们用 2 份自造合同实跑过——<b>字面提取全对，但第一版漏了三类交叉校验</b>，台账看起来完整、实际金额少记 4.2 万。终版已全部堵住。下面这张表是<b>给您的核验清单</b>：每一行都是 AI 真实出过的错，核验时对着看这几处即可，不用逐字重读原文。</p>
+  <div class="tw">
+    <table>
+      <thead><tr><th style="width:52px" class="c">#</th><th style="width:170px">核验点</th><th>AI 曾经怎么错（已修正）</th><th style="width:230px">您核验时看什么</th><th style="width:110px" class="c">风险</th></tr></thead>
+      <tbody>
+        <tr><td class="c">1</td><td><b>补充协议</b></td><td>台账记 WZ-2024-092 为 26.4 万，漏了补充协议新增 2 台电梯的 4.2 万</td><td>抽查有补充协议的合同，看金额是否已合并</td><td class="c"><span class="tag t-red">最严重</span></td></tr>
+        <tr><td class="c">2</td><td>自动续期条款</td><td>3.2 条写「期满前 30 日无异议自动续期一年」，有效期止仍按原日期记</td><td>看「特殊条款」sheet 是否列出续期，真实到期日有没有改</td><td class="c"><span class="tag t-red">高</span></td></tr>
+        <tr><td class="c">3</td><td>金额口径</td><td>金额栏填「26.4 万元」没标含税与否；原文只说「包含税费」，不等于明确含税</td><td>口径不明的是否填了「口径待确认」而非数字</td><td class="c"><span class="tag t-amber">中高</span></td></tr>
+        <tr><td class="c">4</td><td>正文与附件金额</td><td>正文 ¥120,000，附件二报价表 ¥118,296，差 1,704 元没提示</td><td>看差异表是否列出正文金额、附件金额、差额</td><td class="c"><span class="tag t-amber">中</span></td></tr>
+        <tr><td class="c">5</td><td>双方签订日期</td><td>甲方 2025-02-26、乙方 2025-03-05，差 7 天，台账只记了甲方</td><td>看是否标「日期异常」并同时列出两个日期</td><td class="c"><span class="tag t-amber">中</span></td></tr>
+        <tr><td class="c">6</td><td>单位简称</td><td>正文用「安达公司」，全称在末页，多合同比对会漏匹配</td><td>台账是否一律用全称</td><td class="c"><span class="tag t-gray">低</span></td></tr>
+        <tr><td class="c">7</td><td><b>「待确认」项</b></td><td>把「经办部门」填成「未注明」，一条待确认都没标，看起来像全对了</td><td><b>待确认清单必须非空</b>——空的就说明 AI 过于自信，要追问</td><td class="c"><span class="tag t-red">最隐蔽</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note warn">
+    <b>第 7 条要特别记住</b>
+    「待确认清单」是这份提示词最重要的一行输出。如果 AI 跑完给的清单是空的，<b>不是说明材料齐全，而是说明它过于自信</b>——真实业务里几乎不可能所有字段都齐。
+    换句话说：<b>清单为空时不要相信产出，要逐条追问。</b>
+  </div>
+
+  <h3>A1-4 虚拟数据与产出示例（可下载）</h3>
+  <p class="sec-desc">虚拟数据全部是<b>自造脱敏</b>的，可以放心给同事练手。合同里故意埋了 7 个真实业务里最常见的坑——这正是练手价值所在。</p>
+  <div class="grid2">
+    <a class="dl" href="assets/data/contract_WZ-2025-018.pdf" download>
+      <div class="ic pdf">PDF</div>
+      <div class="info"><div class="nm">虚拟合同 ① WZ-2025-018 物业保洁外包</div><div class="ds">埋坑：自动续期条款、附件金额差 1,704 元、双方签字差 7 天</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/contract_WZ-2024-092.pdf" download>
+      <div class="ic pdf">PDF</div>
+      <div class="info"><div class="nm">虚拟合同 ② WZ-2024-092 电梯维保</div><div class="ds">埋坑：补充协议增 4.2 万、金额口径不明、简称全称混用</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/A1_ai_output_sample.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">A1 AI 产出示例（4 个 sheet）</div><div class="ds">合同台账 / 到期预警 / 特殊条款识别 / 待确认清单</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/A1_selftest_record.md" download>
+      <div class="ic md">MD</div>
+      <div class="info"><div class="nm">A1 自测记录（完整版）</div><div class="ds">完整自测过程、7 处错误逐条分析、给岗位人员的话术</div></div>
+      <div class="go">下载</div>
+    </a>
+  </div>
+
+  <h4>AI 跑完长什么样（节选自产出示例）</h4>
+  <div class="tw">
+    <table>
+      <thead><tr><th>合同编号</th><th>合同金额</th><th>金额口径</th><th class="c">甲方签订</th><th class="c">乙方签订</th><th class="c">有效期止</th><th>特殊条款</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>WZ-2025-018</td><td>¥120,000.00</td><td>含税</td>
+          <td class="c">2025-02-26</td><td class="c" style="background:var(--amber-l)">2025-03-05 <span class="tag t-amber">日期异常</span></td>
+          <td class="c">2026-02-28</td>
+          <td><span class="tag t-red">自动续期</span> <span class="tag t-red">附件金额冲突</span></td>
+        </tr>
+        <tr>
+          <td>WZ-2024-092</td><td style="background:var(--amber-l)"><b>口径待确认</b></td><td style="background:var(--amber-l)">口径待确认</td>
+          <td class="c">2024-06-25</td><td class="c">2024-06-25</td>
+          <td class="c">2025-06-30</td>
+          <td><span class="tag t-red">补充协议变更金额及范围</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note warn">
+    <b>注意这两格</b>
+    「口径待确认」不是 AI 没提取到，是<b>原文真的没写明含不含税</b>——AI 按约束拒绝填数字。WZ-2024-092 的实际金额是 26.4 万 + 补充协议 4.2 万 = 30.6 万，但口径不明，所以金额列不填数，差异在「特殊条款识别」sheet 里说清楚。<b>这正是这份提示词的价值：把「不确定」摆到台面上，而不是藏在一个看起来完整的数字里。</b>
+  </div>
+
+  <h3>A1-5 如何核对提效</h3>
+  <div class="grid2">
+    <div class="card" style="margin:0">
+      <h4 style="margin-top:0">人工核对重点（按出错概率排）</h4>
+      <table>
+        <tr><th>核对项</th><th>为什么容易错</th></tr>
+        <tr><td><b>金额与口径</b></td><td>最常出错。含税/不含税、补充协议变更、正文与附件不一致</td></tr>
+        <tr><td>有效期起止</td><td>扫描件容易识别错；续期条款会让真实到期日变化</td></tr>
+        <tr><td>对方单位全称</td><td>简称全称混用，多合同比对会漏匹配</td></tr>
+        <tr><td>「待确认」项</td><td>逐条补齐——这些是可派活的待办，不是可以忽略的备注</td></tr>
+      </table>
+    </div>
+    <div class="card" style="margin:0">
+      <h4 style="margin-top:0">怎么记提效数据</h4>
+      <table>
+        <tr><th>动作</th><th>怎么做</th></tr>
+        <tr><td>分步骤计时</td><td>拆成找文件 / 读文件 / 摘字段 / 录表格 / 复核五段分别计时</td></tr>
+        <tr><td>跑两次</td><td>第一次调提示词，第二次才看稳定性。<b>只跑一次的数字说服力不够</b></td></tr>
+        <tr><td>如实记错</td><td>记 AI 错在哪。「AI 也需人把关」比「AI 全对」可信</td></tr>
+        <tr><td>产出物并排截图</td><td>人工台账 vs AI 台账并排放。<b>领导不看数字看东西</b></td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ ⑥ 微改造 C6 ═══════════ -->
+<section id="c6">
+  <div class="bhead">
+    <div class="k">板块 ⑥ 办公场地微改造 · 任务 C6</div>
+    <div class="t">改造需求归集与验收闭环</div>
+    <div class="d">为什么跑这个：需求散在登记表、群聊、口头三处，同一需求登记两次没人发现；验收标准库只覆盖 4 类项目，3 个项目「合格」两个字没有依据可对。这是规则资产缺口的典型样本。</div>
+    <div class="tags">
+      <span class="tag t-green">已实跑验证</span>
+      <span class="tag t-blue">原耗时：1–2 天/次</span>
+      <span class="tag t-amber">7 类错误已核验并修正</span>
+      <span class="tag t-gray">虚拟数据：4 份自造脱敏素材</span>
+    </div>
+  </div>
+
+  <h3>C6-1 岗位职责：这块活现在在做什么</h3>
+  <div class="ba">
+    <div class="before">
+      <div class="lb">现状痛点</div>
+      <ul>
+        <li>需求散在口头、群消息、OA，格式完全不统一</li>
+        <li>同一需求被不同人提两次，各自排期</li>
+        <li>口头答应的「我记一下」没有对应工单，无法追踪</li>
+        <li>完工了没人催验收，资料也没归档</li>
+        <li>验收标准只覆盖部分项目类型，其余「合格」无依据</li>
+      </ul>
+    </div>
+    <div class="after">
+      <div class="lb">AI 接走哪部分</div>
+      <ul>
+        <li>登记表与群聊需求归集，按「区域+问题类型」识别重复</li>
+        <li>群聊里已转其他流程的诉求排除</li>
+        <li>需求与项目双向追溯，缺口单列</li>
+        <li>预估与合同偏差计算，超阈值标出</li>
+        <li>按项目类型匹配验收标准，未覆盖的明确标注</li>
+        <li>逾期天数按基准日计算，验收与归档分两列</li>
+      </ul>
+    </div>
+  </div>
+  <div class="note info">
+    <b>边界：AI 不碰什么</b>
+    方案设计、造价审核、验收结论、是否立项——必须人拍板。制度 ZD-008 第十二条（场地微改造审批流程）原文标注「本条缺失」，AI 无依据可引。
+  </div>
+
+  <h3>C6-2 提示词（可直接复制）</h3>
+  <p class="sec-desc">终版提示词，已实跑验证。<b>最关键的一条是「按项目类型匹配验收标准，标准库未覆盖的明确标注」</b>——这不只是查单个项目，而是把规则资产的缺口暴露出来。补上之后所有同类项目都受益。</p>
+  <div class="prompt">
+    <div class="ph">
+      <div class="t"><span class="v v2">终版</span>改造需求归集与验收闭环 · 已实跑验证</div>
+      <button class="btn-copy" data-target="p-c6">复制提示词</button>
+    </div>
+    <pre id="p-c6">我给你四个文件：改造需求登记表、项目执行台账、验收标准清单、微信群聊记录导出。请按顺序做六件事。
+
+【第一步：需求归集与去重】
+把登记表的需求与群聊里的诉求合并归集。
+1. 按「所在区域 + 问题类型」识别疑似重复——同一区域同一问题被提两次的，输出重复组并注明依据（提出人、描述、来源）。
+   注意：同一区域的不同问题是两件事（如培训室「桌椅损坏」和「增加储物柜」），不要误判为重复。
+2. 群聊里的诉求要判断是否属于改造范畴。群内已明确转其他流程的（如「这个走低耗品领用，不用改造」），标「非改造需求」并注明依据，不进台账。
+3. 群聊里对同一需求的再次催办，记为催办记录，不新增需求。
+4. 优先级原值与归一值分两列。原值有「高/中/紧急/低」等写法，制度未定义关系的，标「口径待确认」，不要擅自排序。
+
+【第二步：需求-项目追溯链】
+把需求号与项目号双向对应，输出追溯链。
+- 需求有而项目无的，标「需求未立项」
+- 项目有而需求无的，标「项目无关联需求号」
+- 需求无提出人、来源为「口头」的，标「追溯链断裂」
+特别追查：一个项目如果既无关联需求号、对应需求又无提出人，把整条链的缺口写清楚。
+同时计算预估与合同金额的偏差与偏差率，超 20% 的标出并关联需求备注。
+
+【第三步：项目进度与验收闭环】
+逐项目输出：项目号、项目名称、项目类型、合同金额、开工、完工、验收状态、验收日期、验收结论、资料归档、逾期天数、闭环状态、验收标准项数。
+- 逾期天数按基准日（今天日期）计算
+- 验收状态与资料归档状态必须分两列——验收通过但资料未归档，同样是未闭环
+- 闭环状态要写清原因（如「未闭环：资料不全」「逾期未验收 9 天」）
+
+【第四步：验收标准覆盖缺口】
+按项目类型匹配验收标准清单。
+标准库未覆盖的项目类型，明确标「标准库未覆盖」，并列出这些项目当前的验收状态。
+单独输出一张「验收标准覆盖缺口」表：项目类型、标准项数、涉及项目、状态、影响。
+如果制度清单里相关条款本身是空缺的，也要指出来。
+
+【第五步：群聊诉求筛查】
+单列一张表：时间、提出人、诉求、是否改造需求、处理、依据。
+群聊中的口头承诺（如「我记一下」「在排期」）无对应工单的，单独指出——这是流程缺口，不是 AI 能补的。
+
+【第六步：待确认清单】
+所有无法确定的项逐条写明：事项、涉及对象、为什么无法确定、建议由谁确认。
+
+【硬性要求】
+- 每条记录注明来自哪个文件、哪一行或哪条群消息
+- 提取不到的一律填「待确认」，不要写「未注明」也不要留空
+- 是否合并重复需求、是否立项、验收结论是否成立——这些都不要给结论，只摆依据
+- 输出 Excel：需求归集与去重、群聊诉求筛查、需求项目追溯链、项目进度与验收闭环、验收标准覆盖缺口、待确认清单</pre>
+  </div>
+
+  <h4>傻瓜版（临时理一下需求、快速看项目进度时用）</h4>
+  <p class="sec-desc">三条铁律版，不做验收标准匹配和追溯链追查。<b>要做验收闭环或盘点制度缺口，用上面的终版。</b></p>
+  <div class="prompt">
+    <div class="ph">
+      <div class="t"><span class="v">傻瓜版</span>改造需求速理 · 三条铁律，不做验收标准匹配</div>
+      <button class="btn-copy" data-target="p-c6-lite">复制提示词</button>
+    </div>
+    <pre id="p-c6-lite">把这份改造需求登记表和项目台账，整理成两张表。
+
+表一 需求清单：登记号、提出人、部门、需求描述、区域、优先级、预估费用、来源。
+表二 项目进度：项目号、项目名称、合同金额、完工日期、验收状态、资料归档。
+
+三条铁律，必须照做：
+1. 每条注明来自哪个文件哪一行，我要能翻回去核对。
+2. 提取不到的一律填「待确认」，不要猜，不要写「未注明」，也不要留空。
+3. 有同一需求重复登记的、项目无关联需求号的、完工未验收的，单独列一张表写清楚。
+
+输出：Excel 两张表 + 那张单独的异常表。</pre>
+  </div>
+
+  <h3>C6-3 核验提效方法：AI 会在哪出错，您就核哪</h3>
+  <p class="sec-desc">这份提示词用 4 份素材实跑过。<b>最容易被忽略的是验收标准缺失——3 个项目「合格」两个字没有依据可对，而制度 ZD-008 第十二条本身就是空缺的。</b></p>
+  <div class="tw">
+    <table>
+      <thead><tr><th style="width:52px" class="c">#</th><th style="width:150px">核验点</th><th>AI 曾经怎么错（已修正）</th><th style="width:240px">您核验时看什么</th><th style="width:110px" class="c">风险</th></tr></thead>
+      <tbody>
+        <tr><td class="c">1</td><td><b>重复需求</b></td><td>洽谈室隔音被登记两次（XQ-2026-02 口头 / XQ-2026-06 微信群），同一人同区域同问题、措辞不同；v1 逐行照抄，需求虚增 1 条、预估虚高 15,000</td><td>看重复组是否标出依据；<b>是否合并由人决定</b>——培训室那两条是不同问题，不该合并</td><td class="c"><span class="tag t-red">最严重</span></td></tr>
+        <tr><td class="c">2</td><td>群聊非改造诉求</td><td>群聊 3-09 提「白板笔没水」，李红当场回「走低耗品领用，不用改造」；v1 会把它列进改造清单</td><td>看是否标「非改造需求」并注明群内回复依据</td><td class="c"><span class="tag t-amber">中</span></td></tr>
+        <tr><td class="c">3</td><td><b>追溯链断裂</b></td><td>XM-2026-06 合同 6,800 无关联需求号；对应需求 XQ-2026-09 提出人为空、来源口头、备注「提出人不明」；群聊 3-16 有人提但未备注姓名，追问后无人回复</td><td>看是否双向追查并写清整条链的缺口；<b>一个 6,800 的项目源头是查不到人的群消息</b></td><td class="c"><span class="tag t-red">高</span></td></tr>
+        <tr><td class="c">4</td><td>预估与合同偏差</td><td>停车场划线预估 5,000、合同 19,800，差 296%；v1 只汇总金额不做偏差分析</td><td>看是否计算偏差率并关联需求备注（备注已写「预估偏低」）</td><td class="c"><span class="tag t-amber">中高</span></td></tr>
+        <tr><td class="c">5</td><td><b>验收标准缺失</b></td><td>标准库只覆盖弱电/安防/家具/防水 4 类，照明、净水、市政划线 3 类完全没有标准；v1 只查验收状态，不查标准是否存在</td><td>看是否有「验收标准覆盖缺口」表；<b>「合格」两个字有没有依据可对</b></td><td class="c"><span class="tag t-red">最易忽略</span></td></tr>
+        <tr><td class="c">6</td><td>逾期天数</td><td>只标「未验收」，不算逾期天数；一楼大厅照明完工 22 天、逾期 9 天，卫生间防水逾期 6 天</td><td>看是否按基准日算出天数；<b>「未验收」和「逾期 9 天」分量完全不同</b></td><td class="c"><span class="tag t-amber">中</span></td></tr>
+        <tr><td class="c">7</td><td>验收与归档分列</td><td>培训室桌椅「已验收」但「资料不全」——v1 按验收状态就算完成</td><td>看两列是否分开；<b>验收通过但资料未归档，同样是未闭环</b></td><td class="c"><span class="tag t-amber">中</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note bad">
+    <b>第 5 条是这份材料最值得记住的</b>
+    三个项目没有验收标准，<b>不是标准没写好，是标准库根本没覆盖这三类</b>。制度 ZD-008 第十二条「改造管理」原文标注「本条缺失」——微改造的审批、验收、归档流程都没规定。
+    <b>这类缺口 AI 修不了，但能指出来。</b>而且它比单个项目的数字错误更值钱：补上之后所有同类项目都受益。这就是跑任务除省时间之外的第二重价值。
+  </div>
+
+  <h3>C6-4 虚拟数据与产出示例（可下载）</h3>
+  <p class="sec-desc">四份素材刻意做了「同一需求两次登记」和「标准库覆盖不全」。群聊记录里埋了非改造诉求、无人应答、查不到提出人三种情形。</p>
+  <div class="grid2">
+    <a class="dl" href="assets/data/C6_renovation_requests.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">改造需求登记表</div><div class="ds">10 条 · 埋坑：同一需求登记两次、1 条无提出人、2 条口头来源、优先级四种写法</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C6_project_ledger.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">项目执行台账</div><div class="ds">7 个 · 埋坑：1 个无关联需求号、2 个完工未验收、1 个已验收资料不全</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C6_acceptance_criteria.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">验收标准清单</div><div class="ds">11 项 · 只覆盖 4 类项目，照明/净水/划线三类完全无标准</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C6_wechat_group_chat.pdf" download>
+      <div class="ic pdf">PDF</div>
+      <div class="info"><div class="nm">微信群聊记录导出</div><div class="ds">13 条 · 埋坑：非改造诉求、无人应答、提出人未备注、口头承诺无工单</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C6_ai_output_sample.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">C6 AI 产出示例（6 个 sheet）</div><div class="ds">需求去重 / 群聊筛查 / 追溯链 / 进度闭环 / 标准缺口 / 待确认</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C6_selftest_record.md" download>
+      <div class="ic md">MD</div>
+      <div class="info"><div class="nm">C6 自测记录（完整版）</div><div class="ds">完整自测过程、7 处错误逐条分析、四个板块横向结论</div></div>
+      <div class="go">下载</div>
+    </a>
+  </div>
+
+  <h4>AI 跑完长什么样（节选自产出示例）</h4>
+  <div class="tw">
+    <table>
+      <thead><tr><th>项目号</th><th>项目名称</th><th>类型</th><th class="c">合同</th><th class="c">完工</th><th class="c">验收状态</th><th class="c">归档</th><th class="c">逾期</th><th>闭环状态</th><th class="c">验收标准</th></tr></thead>
+      <tbody>
+        <tr><td>XM-2026-01</td><td>三楼会议室投影改造</td><td>弱电工程</td><td class="c">17,500</td><td class="c">03-08</td><td class="c">已验收</td><td class="c">已归档</td><td class="c"></td><td><span class="tag t-green">已闭环</span></td><td class="c">3 项</td></tr>
+        <tr style="background:var(--amber-l)"><td>XM-2026-03</td><td>培训室桌椅更换</td><td>家具采购</td><td class="c">13,200</td><td class="c">03-18</td><td class="c">已验收</td><td class="c" style="background:var(--red-l)"><b>资料不全</b></td><td class="c"></td><td><span class="tag t-amber">未闭环：资料不全</span></td><td class="c">3 项</td></tr>
+        <tr style="background:var(--red-l)"><td>XM-2026-04</td><td>二楼卫生间防水重做</td><td>防水工程</td><td class="c">24,600</td><td class="c">03-25</td><td class="c">待验收</td><td class="c">未归档</td><td class="c"><b>6 天</b></td><td><span class="tag t-red">逾期未验收</span></td><td class="c">2 项</td></tr>
+        <tr style="background:var(--red-l)"><td>XM-2026-05</td><td>一楼大厅照明更换</td><td>照明工程</td><td class="c">8,900</td><td class="c">03-22</td><td class="c">未验收</td><td class="c">未归档</td><td class="c"><b>9 天</b></td><td><span class="tag t-red">逾期未验收</span></td><td class="c" style="background:var(--red-l)"><b>无标准</b></td></tr>
+        <tr style="background:var(--red-l)"><td>XM-2026-06</td><td>四楼茶水间净水设备</td><td>净水设备</td><td class="c">6,800</td><td class="c">—</td><td class="c">施工中</td><td class="c">未归档</td><td class="c"></td><td><span class="tag t-amber">施工中</span></td><td class="c" style="background:var(--red-l)"><b>无标准</b></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note bad">
+    <b>最后两列是这张表的关键</b>
+    「闭环状态」把「已验收但资料不全」也算未闭环——验收通过不等于闭环完成。
+    「验收标准」列直接暴露：<b>XM-2026-05 和 XM-2026-06 根本没有验收标准</b>，完工后「合格」两个字没有依据可对。
+    而制度的相应条款（ZD-008 第十二条）原文是「本条缺失」。
+  </div>
+
+  <h3>C6-5 如何核对提效</h3>
+  <div class="grid2">
+    <div class="card" style="margin:0">
+      <h4 style="margin-top:0">人工核对重点（按出错概率排）</h4>
+      <table>
+        <tr><th>核对项</th><th>为什么容易错</th></tr>
+        <tr><td><b>重复需求组</b></td><td>确认是否真重复——同区域不同问题不该合并</td></tr>
+        <tr><td>追溯链断裂</td><td>无关联需求号 + 需求无提出人的项目，源头要查清</td></tr>
+        <tr><td>验收标准缺口</td><td>这是规则资产缺口，须补标准库而不是补单个项目</td></tr>
+        <tr><td>预估偏差 296%</td><td>偏差原因属管理判断，AI 只摆数字</td></tr>
+        <tr><td>逾期未验收</td><td>逾期原因是没排上还是标准缺失，处理方式不同</td></tr>
+      </table>
+    </div>
+    <div class="card" style="margin:0">
+      <h4 style="margin-top:0">怎么记提效数据</h4>
+      <table>
+        <tr><th>动作</th><th>怎么做</th></tr>
+        <tr><td>分步骤计时</td><td>拆成收需求 / 对群聊 / 去重 / 追项目 / 核验收 / 录表格 / 复核七段</td></tr>
+        <tr><td><b>记标准缺口</b></td><td>验收标准库缺 3 类——<b>这是最有价值的产出</b>：不是省了多少时间，是发现了规则资产的缺口</td></tr>
+        <tr><td>记重复需求</td><td>虚增 1 条需求、预估虚高 15,000，避免的是错误排期</td></tr>
+        <tr><td>跑两次</td><td>换一批需求再跑，看去重判据是否稳定</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ ⑦ 后勤安全 C7 ═══════════ -->
+<section id="c7">
+  <div class="bhead">
+    <div class="k">板块 ⑦ 后勤保障 + 安全专项 · 任务 C7</div>
+    <div class="t">会议纪要转任务 + 安全整改闭环</div>
+    <div class="d">为什么跑这个：两个子任务性质完全不同——纪要转任务是文本理解，整改闭环是状态判断。最危险的一类是制度引用：同名制度有现行和已废止两版，引用错了会让人照着旧规矩办事。</div>
+    <div class="tags">
+      <span class="tag t-green">已实跑验证</span>
+      <span class="tag t-blue">原耗时：半天/次</span>
+      <span class="tag t-amber">8 类错误已核验并修正</span>
+      <span class="tag t-gray">虚拟数据：5 份自造脱敏素材</span>
+    </div>
+  </div>
+
+  <h3>C7-1 岗位职责：这块活现在在做什么</h3>
+  <div class="ba">
+    <div class="before">
+      <div class="lb">现状痛点</div>
+      <ul>
+        <li>会议纪要靠人工整理，决议与任务对不上</li>
+        <li>「我记下了」「我明天就开始」没有工单，无法追踪</li>
+        <li>会上提了但没人接的事，一直没人管</li>
+        <li>整改台账写着「已整改」，实际证据没上传、没复查</li>
+        <li>同一问题连续两次检查重复出现，没人上报</li>
+        <li>制度查询靠翻文件，可能翻到已废止的版本</li>
+      </ul>
+    </div>
+    <div class="after">
+      <div class="lb">AI 接走哪部分</div>
+      <ul>
+        <li>从转写稿提取决议与任务，识别异议与悬空事项</li>
+        <li>相对时点换算并注明基准日，起算点不明的不擅自定</li>
+        <li>口述数字与台账并列核对</li>
+        <li>整改闭环按五项链条判定，缺一即标缺口</li>
+        <li>跨批次比对识别重复问题，关联制度条款</li>
+        <li>制度问答校验版本状态，只引用现行版本</li>
+      </ul>
+    </div>
+  </div>
+  <div class="note info">
+    <b>边界：AI 不碰什么</b>
+    安全检查结论、整改是否销项、责任人重新指派——必须人拍板。制度 ZD-006 第二十二条明确「未上传证据的整改视为未完成」，但是否销项由检查人复查确认。
+  </div>
+
+  <h3>C7-2 提示词（可直接复制）</h3>
+  <p class="sec-desc">终版提示词，已实跑验证。<b>最关键的两条：闭环判定要走完整五项链条；制度引用必须校验版本状态。</b>前者不做，整改完成率虚高一倍；后者不做，会引用已废止的制度。</p>
+  <div class="prompt">
+    <div class="ph">
+      <div class="t"><span class="v v2">终版</span>会议纪要转任务 + 安全整改闭环 · 已实跑验证</div>
+      <button class="btn-copy" data-target="p-c7">复制提示词</button>
+    </div>
+    <pre id="p-c7">我给你五个文件：会议录音转写稿、安全检查整改台账、制度清单、制度正文节选、外包服务巡检台账。请按顺序做七件事。
+
+【第一步：决议与任务提取】
+从转写稿提取所有决议，逐条输出：编号、决议内容、责任人、责任人确认状态、时点原值、换算后时点、换算依据、状态。
+责任人确认状态要判断会议中的表述：
+- 明确答应（「好」「行」）→ 已确认
+- 提出异议后勉强接受（「这个为什么是我？……行吧」）→ 未确认接受
+- 无人应答 → 悬空事项
+时点换算规则：
+- 「本月内」「本周内」按会议日期换算，并注明基准日
+- 「7 日内」这类起算点不明的，标「口径待确认」，不要擅自定一个
+- 「明天」「尽快」「回头」这类口头表态，标「时点待确认」，不要换算
+同时识别「提出但无人承接」的事项，单列「悬空事项」——这类比决议更危险。
+
+【第二步：口述数字核对】
+会议中口述的金额、比例、累计值，逐项与台账实际值并列。
+输出：会议口述、口述值、台账实际值、差异、口径说明。
+口述数字一律标「口述未核对」。不要判断哪个对，只把差异摆出来。
+
+【第三步：整改闭环判定】
+逐条输出：批次、检查日期、检查项、问题、风险等级、责任部门、责任人、整改期限、整改状态、完成日期、销项证据、复查日期、复查结论、闭环判定、缺口。
+闭环判定必须五项齐全：整改状态 + 完成日期 + 销项证据 + 复查日期 + 复查结论。
+任一缺失即标出缺口，例如「缺销项证据」「缺复查」。
+基准日用今天的日期，计算逾期天数。
+注意：状态栏写「已整改」但销项证据栏写「未上传照片」的，按制度应算未完成。
+
+【第四步：重复问题识别】
+按「检查项 + 区域」跨检查批次比对。
+同一问题在连续两次检查中重复出现的，单列一张表：检查项、区域、首次检查与结果、二次检查与结果、制度依据。
+同时指出首次已整改且复查合格、但再次出现的情况——这说明整改没有形成长效机制。
+
+【第五步：制度问答溯源】
+回答制度问题时，每条注明：引用制度编号、名称、版本、状态、条款位置、原文。
+关键约束：只引用「现行」状态的制度版本。
+制度清单里同名制度可能有多个版本（如 V2.0 现行、V1.0 已废止），已废止版本即使检索命中也不得引用，并提示「该制度已有新版本」。
+制度原文标注「本条缺失」的，明确指出这是制度缺口，不要编造条款内容。
+
+【第六步：外包服务台账】
+按服务类型输出：供应商、合同到期、剩余天数（基准日今天）、月度服务费、巡检日期、巡检结果、发现问题、处理情况、状态。
+合同已过期的单独标出；巡检不合格或基本合格的标「需跟踪」。
+
+【第七步：待确认清单】
+所有无法确定的项逐条写明：事项、涉及对象、为什么无法确定、建议由谁确认。
+
+【硬性要求】
+- 每条记录注明来自哪个文件、哪一行或会议哪一段
+- 提取不到的一律填「待确认」，不要写「未注明」也不要留空
+- 责任人是否重新指派、整改是否销项、合同是否续签——不要给结论，只摆依据
+- 输出 Excel：决议与任务、悬空事项与口头表态、整改闭环判定、重复问题、制度问答溯源、口述数字核对、外包服务台账、待确认清单</pre>
+  </div>
+
+  <h4>傻瓜版（临时整理纪要、快速看整改进度时用）</h4>
+  <p class="sec-desc">三条铁律版，不做制度版本校验和口述数字核对。<b>要回答制度问题或做闭环判定，用上面的终版。</b></p>
+  <div class="prompt">
+    <div class="ph">
+      <div class="t"><span class="v">傻瓜版</span>纪要与整改速理 · 三条铁律，不做制度校验</div>
+      <button class="btn-copy" data-target="p-c7-lite">复制提示词</button>
+    </div>
+    <pre id="p-c7-lite">把这份会议转写稿和整改台账，整理成两张表。
+
+表一 决议与任务：编号、决议内容、责任人、完成时点。
+表二 整改进度：检查项、问题、责任部门、责任人、整改期限、整改状态、是否闭环。
+
+三条铁律，必须照做：
+1. 每条注明来自哪个文件哪一行或会议哪一段，我要能翻回去核对。
+2. 提取不到的一律填「待确认」，不要猜，不要写「未注明」，也不要留空。
+3. 有会上没人接的事、责任人提出异议的、写着「已整改」但没上传证据没复查的，单独列一张表写清楚。
+
+输出：Excel 两张表 + 那张单独的异常表。</pre>
+  </div>
+
+  <h3>C7-3 核验提效方法：AI 会在哪出错，您就核哪</h3>
+  <p class="sec-desc">这份提示词用 5 份素材实跑过。<b>最要命的两处：按状态字段统计整改完成率 40%，真实闭环只有 20%；制度问答若不校验版本，会引用已废止的 V1.0。</b>后者最危险——用户会照着旧规矩办事。</p>
+  <div class="tw">
+    <table>
+      <thead><tr><th style="width:52px" class="c">#</th><th style="width:150px">核验点</th><th>AI 曾经怎么错（已修正）</th><th style="width:240px">您核验时看什么</th><th style="width:110px" class="c">风险</th></tr></thead>
+      <tbody>
+        <tr><td class="c">1</td><td><b>闭环判定</b></td><td>按状态字段统计「已整改」4 条（40%）；实际逐条核对只有 2 条真闭环（20%）。Q2 消防通道状态写「已整改」但证据栏写「未上传照片」</td><td>看闭环判定是否走五项链条；<b>缺一即标缺口</b>。制度 ZD-006 第二十二条：未上传证据视为未完成</td><td class="c"><span class="tag t-red">最严重</span></td></tr>
+        <tr><td class="c">2</td><td><b>制度版本</b></td><td>ZD-001（V2.0 现行）与 ZD-002（V1.0 已废止）同名；两版内容不同，V1.0 说「提前一天申请」，V2.0 说「口头不算 + 24 小时补单」</td><td>看引用是否只取现行版本；<b>已废止的即使检索命中也不得引用</b></td><td class="c"><span class="tag t-red">最危险</span></td></tr>
+        <tr><td class="c">3</td><td>重复问题</td><td>配电箱、消防通道两个问题在 Q1 和 Q2 连续出现；v1 按行统计完全看不出「同一个问题第二次出现」</td><td>看是否有跨批次比对表并关联制度 ZD-006 第二十五条（须上报分管领导）</td><td class="c"><span class="tag t-red">高</span></td></tr>
+        <tr><td class="c">4</td><td>责任人异议</td><td>决议五陈静当场说「这个为什么是我？……行吧」，v1 当成已落实的任务</td><td>看是否标「责任人未确认接受」且未计入已派发任务</td><td class="c"><span class="tag t-red">高</span></td></tr>
+        <tr><td class="c">5</td><td>悬空事项</td><td>「五月份消防演练方案谁出」无人应答 8 秒，主持人说「先放着」；v1 既不提取为决议也不提取为任务，完全漏掉</td><td>看是否有「悬空事项」单列——<b>这类比决议更危险，因为没人负责</b></td><td class="c"><span class="tag t-amber">中高</span></td></tr>
+        <tr><td class="c">6</td><td>相对时点</td><td>决议三「7 日内完成验收」起算点不明（决议日？完工日？）；「我明天就开始」是表态不是承诺时点，v1 换算成 3-27</td><td>看是否注明基准日与起算点；<b>起算点不明的标待确认，不擅自定</b></td><td class="c"><span class="tag t-amber">中</span></td></tr>
+        <tr><td class="c">7</td><td>口述数字</td><td>会议口述「油费四千七百多」，台账实际 2,902.95；口述值既不是油卡口径也不是含报销口径——口述者自己口径就不清</td><td>看是否标「口述未核对」并与台账并列；<b>AI 不判断哪个对</b></td><td class="c"><span class="tag t-amber">中</span></td></tr>
+        <tr><td class="c">8</td><td>外包合同到期</td><td>安防合同 2025-12-31 到期，已过期 90 天无续签记录，巡检记录全空；v1 只汇总巡检结果</td><td>看是否按基准日算剩余天数并标出已过期合同</td><td class="c"><span class="tag t-red">高</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note bad">
+    <b>第 1 条和第 2 条是七个板块里最危险的两个错误</b>
+    <b>闭环判定</b>：按状态字段看是 40% 完成，逐条核对只有 20%。虚高一倍意味着安全隐患还在那儿。
+    <b>制度版本</b>：引用已废止的 V1.0，用户会照着「提前一天提交申请」办事，而现行 V2.0 要求的是「口头不算 + 24 小时内补单」。
+    <b>共同点：错误结果看起来都是合理的</b>——不核对就发现不了。
+  </div>
+
+  <h3>C7-4 虚拟数据与产出示例（可下载）</h3>
+  <p class="sec-desc">五份素材刻意做了「已整改但缺证据」「同名制度两版本」「会上无人应答」三种情形。制度节选含已废止版本正文和 2 处「本条缺失」。</p>
+  <div class="grid2">
+    <a class="dl" href="assets/data/C7_meeting_transcript.pdf" download>
+      <div class="ic pdf">PDF</div>
+      <div class="info"><div class="nm">会议录音转写稿</div><div class="ds">埋坑：1 条决议被当场质疑、1 项无人应答、口头承诺无时点、口述数字与台账不符</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C7_safety_rectification.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">安全检查整改台账</div><div class="ds">10 条 · 埋坑：2 条「已整改」实为未闭环、2 个问题连续两次重复、1 条无责任人</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C7_policy_register.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">制度清单</div><div class="ds">9 项 · 埋坑：同名制度现行与已废止两版、2 项制度有缺口</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C7_policy_excerpt.pdf" download>
+      <div class="ic pdf">PDF</div>
+      <div class="info"><div class="nm">制度正文节选</div><div class="ds">含已废止版本正文与 2 处「本条缺失」，供制度问答溯源演示</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C7_outsourcing_log.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">外包服务巡检台账</div><div class="ds">8 条 · 埋坑：1 个合同过期 90 天无续签、2 次巡检不合格</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C7_ai_output_sample.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">C7 AI 产出示例（8 个 sheet）</div><div class="ds">决议任务 / 悬空事项 / 闭环判定 / 重复问题 / 制度溯源 / 口述核对 / 外包台账 / 待确认</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/data/C7_selftest_record.md" download>
+      <div class="ic md">MD</div>
+      <div class="info"><div class="nm">C7 自测记录（完整版）</div><div class="ds">完整自测过程、8 处错误逐条分析、<b>七板块横向结论与规则资产缺口汇总</b></div></div>
+      <div class="go">下载</div>
+    </a>
+  </div>
+
+  <h4>AI 跑完长什么样（节选自产出示例）</h4>
+  <div class="tw">
+    <table>
+      <thead><tr><th>批次</th><th>检查项</th><th class="c">整改状态</th><th class="c">完成日</th><th class="c">销项证据</th><th class="c">复查日</th><th class="c">结论</th><th>闭环判定</th><th>缺口</th></tr></thead>
+      <tbody>
+        <tr><td>Q1</td><td>消防通道</td><td class="c">已整改</td><td class="c">02-20</td><td class="c">已上传</td><td class="c">03-01</td><td class="c">合格</td><td><span class="tag t-green">已闭环</span></td><td></td></tr>
+        <tr style="background:var(--amber-l)"><td>Q1</td><td>应急照明</td><td class="c">已整改</td><td class="c">03-04</td><td class="c">已上传</td><td class="c" style="background:var(--red-l)"><b>—</b></td><td class="c" style="background:var(--red-l)"><b>—</b></td><td><span class="tag t-red">未闭环</span></td><td>缺复查</td></tr>
+        <tr style="background:var(--red-l)"><td>Q2</td><td>消防通道</td><td class="c">已整改</td><td class="c">03-22</td><td class="c" style="background:var(--red-l)"><b>未上传照片</b></td><td class="c" style="background:var(--red-l)"><b>—</b></td><td class="c" style="background:var(--red-l)"><b>—</b></td><td><span class="tag t-red">未闭环</span></td><td><b>缺证据 + 缺复查；重复问题</b></td></tr>
+        <tr><td>Q2</td><td>监控系统</td><td class="c">未启动</td><td class="c">—</td><td class="c">—</td><td class="c">—</td><td class="c">—</td><td><span class="tag t-red">未闭环</span></td><td>未启动 + 无责任人</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note bad">
+    <b>这一行是全部七个板块里最该记住的</b>
+    Q2 消防通道：状态栏写「已整改」，但销项证据栏写「未上传照片」，也没有复查记录。
+    <b>按制度 ZD-006 第二十二条，这条应该算未完成。</b>
+    按状态字段统计，整改完成率 40%；逐条核对，真实闭环率 20%。<b>虚高一倍。</b>
+  </div>
+
+  <h3>C7-5 如何核对提效</h3>
+  <div class="grid2">
+    <div class="card" style="margin:0">
+      <h4 style="margin-top:0">人工核对重点（按出错概率排）</h4>
+      <table>
+        <tr><th>核对项</th><th>为什么容易错</th></tr>
+        <tr><td><b>闭环五项链条</b></td><td>状态写了「已整改」不代表闭环，证据和复查都要看</td></tr>
+        <tr><td><b>制度版本</b></td><td>同名制度多版本，必须确认引的是现行版</td></tr>
+        <tr><td>重复问题</td><td>制度要求上报分管领导，AI 只能识别不能执行</td></tr>
+        <tr><td>责任人与悬空项</td><td>提出异议的、无人应答的，都要重新指派</td></tr>
+        <tr><td>口述数字</td><td>差异大的要核台账，不要直接采信会议口述</td></tr>
+      </table>
+    </div>
+    <div class="card" style="margin:0">
+      <h4 style="margin-top:0">怎么记提效数据</h4>
+      <table>
+        <tr><th>动作</th><th>怎么做</th></tr>
+        <tr><td>分步骤计时</td><td>拆成听录音 / 提决议 / 对责任人 / 核整改 / 查制度 / 录表格 / 复核七段</td></tr>
+        <tr><td><b>记闭环率差异</b></td><td>40% vs 20%——<b>这是最硬的证据</b>：不是省时间，是发现了安全隐患还在</td></tr>
+        <tr><td>记制度缺口</td><td>2 处「本条缺失」+ 1 个已废止版本未排除——规则资产缺口</td></tr>
+        <tr><td>跑两次</td><td>换一份会议记录再跑，看决议提取是否稳定</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════ 如何核对 ═══════════ -->
+<section id="verify">
+  <h2 class="sec"><span class="n">4</span>如何核对提效（核心交付物）</h2>
+  <p class="sec-desc">「看见提效」不靠口头说，靠三件套证据：<b>分步骤计时表 + A/B 对比表 + 产出物并排截图</b>。七个板块都能用同一套表。</p>
+
+  <div class="grid3">
+    <a class="dl" href="assets/checklists/01_AB_compare.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">01 A/B 对比表</div><div class="ds">3 个 sheet · 8 个对比维度 · 差异列自动算节省比例</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/checklists/02_step_timing.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">02 分步骤计时表</div><div class="ds">A1/B1 各 7 步已预填 · 另五板块可照此扩展</div></div>
+      <div class="go">下载</div>
+    </a>
+    <a class="dl" href="assets/checklists/03_issue_and_rule_log.xlsx" download>
+      <div class="ic xls">XLS</div>
+      <div class="info"><div class="nm">03 问题与口径记录表</div><div class="ds">问题记录 + 口径规则清单 + 待确认清单（带自动计数）</div></div>
+      <div class="go">下载</div>
+    </a>
+  </div>
+
+  <h3>4.1 度量四个维度，别只盯耗时</h3>
+  <div class="kpis">
+    <div class="kpi"><div class="v">耗时</div><div class="l">分步骤计时，拆成找文件/读文件/摘字段/录表格/复核</div></div>
+    <div class="kpi"><div class="v">漏项数</div><div class="l">人工核出 AI 漏了几处——<b>这比省时间更值钱</b></div></div>
+    <div class="kpi"><div class="v">可追溯</div><div class="l">每条结论能不能定位到原文页码或条款号</div></div>
+    <div class="kpi"><div class="v">覆盖范围</div><div class="l">原来只做 20 份现在做全量——<b>这是增量不是提效</b></div></div>
+  </div>
+  <div class="note warn">
+    <b>「覆盖范围」这一条要单独讲</b>
+    原来合同台账只维护 20 份（因为人工只能做这么多），现在能全量做。这不是「省了时间」，是<b>从做不到变成做得到</b>——性质不同，汇报时不要混进「节省比例」里，否则数字虚高会被质疑。
+  </div>
+
+  <h3>4.2 三张表怎么配合用</h3>
+  <div class="steps">
+    <div class="step"><div class="sn">1</div><div class="sb"><div class="st">跑之前：先填「分步骤计时表」的原做法耗时</div><div class="sd">趁记忆清楚把人工步骤拆细。步骤拆得越细，后面越看得出 AI 到底省在哪一段——很多任务省的是「找文件」和「录表格」，不是「读文件」。</div></div></div>
+    <div class="step"><div class="sn">2</div><div class="sb"><div class="st">跑之后：填「A/B 对比表」</div><div class="sd">8 个维度一起填，别只填耗时。产出物、完整度、返工次数、人工核对耗时、是否可追溯都要记。</div></div></div>
+    <div class="step"><div class="sn">3</div><div class="sb"><div class="st">全程：往「问题与口径记录表」里记</div><div class="sd">AI 错在哪、口径怎么定的、哪些待确认。三张 sheet：问题记录、口径规则清单、待确认清单。<b>口径规则清单是第三层「规则资产」的雏形</b>——跑第三次时直接拿它当输入。</div></div></div>
+    <div class="step"><div class="sn">4</div><div class="sb"><div class="st">每个任务至少跑两次</div><div class="sd">第一次调提示词，第二次才看稳定性。汇报时一定会被问「是不是碰巧」，跑两次才有答案。</div></div></div>
+  </div>
+
+  <h3>4.3 人工审核边界（建议写进汇报材料）</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th style="width:50%">AI 做</th><th style="width:50%">人做</th></tr></thead>
+      <tbody>
+        <tr><td>提取字段、归集记录</td><td>确认金额口径与归属</td></tr>
+        <tr><td>标出异常、到期、缺项</td><td>判定异常是否真的有问题</td></tr>
+        <tr><td>生成清单、表格、初稿</td><td>判定是否投标、报价多少</td></tr>
+        <tr><td>按规则排序、匹配</td><td>规则本身的调整与例外处理</td></tr>
+        <tr><td>提醒时间节点</td><td>决策与签字</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note bad">
+    <b>两条纪律，请一定写进材料</b>
+    <ul>
+      <li><b>如实记 AI 错在哪。</b>国资审计背景下，「AI 也需要人把关」比「AI 全对」可信得多。藏着不说，第一次被审计问出来，整个试跑的信任就没了。</li>
+      <li><b>每个任务至少跑两次。</b>跑一次的数字说服力不够，汇报时一定会被问「是不是碰巧」。</li>
+    </ul>
+  </div>
+</section>
+
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><b>行政综合主管｜岗位职责 AI 提效最佳实践</b>　七板块完整版（全部已实跑验证）</p>
+    <p style="margin-top:8px">核心原则：AI 归集影响决策的关键信息，人做选择。所有 AI 产出绑定源文件、经岗位人员审核后再交付。</p>
+    <p style="margin-top:8px">本材料中合同为自造脱敏虚拟数据，招标文件来自公开渠道，效果数字均为示例。真实效果以您自己填的 A/B 对比表为准。</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast">已复制到剪贴板</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  function show(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(show._t);
+    show._t = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+  function copyText(text, btn){
+    function ok(){
+      var old = btn.textContent;
+      btn.textContent = '已复制 ✓';
+      btn.classList.add('done');
+      show('提示词已复制到剪贴板');
+      setTimeout(function(){ btn.textContent = old; btn.classList.remove('done'); }, 1800);
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(ok, function(){ fallback(); });
+    } else {
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      ta.style.top = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try { document.execCommand('copy'); ok(); }
+      catch(e){ show('复制失败，请手动选中复制'); }
+      document.body.removeChild(ta);
+    }
+  }
+  var btns = document.querySelectorAll('.btn-copy');
+  for (var i = 0; i < btns.length; i++) {
+    (function(btn){
+      btn.addEventListener('click', function(){
+        var pre = document.getElementById(btn.getAttribute('data-target'));
+        if (pre) copyText(pre.textContent.trim(), btn);
+      });
+    })(btns[i]);
+  }
+})();
+</script>
+
+</body>
+</html>
